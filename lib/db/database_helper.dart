@@ -116,4 +116,11 @@ class DatabaseHelper {
     ''');
     return r.first;
   }
+
+    Future<Map<String, int>> getCategoryCounts() async {
+    final db = await database;
+    final rows = await db.rawQuery(
+        'SELECT category, COUNT(*) AS n FROM questions GROUP BY category ORDER BY category');
+    return {for (final r in rows) r['category'] as String: r['n'] as int};
+  }
 }
