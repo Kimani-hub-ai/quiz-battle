@@ -1,16 +1,19 @@
 import 'package:flutter/material.dart';
+import '../db/database_helper.dart';
 import '../models/game_mode.dart';
 import '../models/player_result.dart';
 import 'quiz_screen.dart';
 
 class ResultsScreen extends StatelessWidget {
   final String category;
+  final String stage;
   final GameMode mode;
   final List<PlayerResult> results;
 
   const ResultsScreen({
     super.key,
     required this.category,
+    required this.stage,
     required this.mode,
     required this.results,
   });
@@ -35,15 +38,15 @@ class ResultsScreen extends StatelessWidget {
       subtitle = '${top.correct} of ${top.total} correct';
     } else if (sorted.length > 1 && sorted[0].score == sorted[1].score) {
       headline = "It's a tie!";
-      subtitle = 'Evenly matched in $category';
+      subtitle = 'Evenly matched in $stage';
     } else {
       headline = '${top.name} wins!';
-      subtitle = 'Champion of $category';
+      subtitle = 'Champion of $stage';
     }
 
     return Scaffold(
       appBar: AppBar(
-        title: Text('$category Results'),
+        title: Text('$stage Results'),
         automaticallyImplyLeading: false,
       ),
       body: SafeArea(
@@ -58,7 +61,7 @@ class ResultsScreen extends StatelessWidget {
                 builder: (context, v, child) =>
                     Transform.scale(scale: v, child: child),
                 child: const Icon(Icons.emoji_events,
-                    size: 110, color: Colors.amber),
+                    size: 100, color: Colors.amber),
               ),
               const SizedBox(height: 8),
               Text(
@@ -70,7 +73,23 @@ class ResultsScreen extends StatelessWidget {
               const SizedBox(height: 4),
               Text(subtitle,
                   style: const TextStyle(fontSize: 16, color: Colors.grey)),
-              const SizedBox(height: 24),
+              if (mode == GameMode.solo) ...[
+                const SizedBox(height: 12),
+                Row(
+                  mainAxisAlignment: MainAxisAlignment.center,
+                  children: [
+                    for (var s = 1; s <= 3; s++)
+                      Icon(
+                        s <= DatabaseHelper.starsFor(top.correct, top.total)
+                            ? Icons.star
+                            : Icons.star_border,
+                        size: 40,
+                        color: Colors.amber,
+                      ),
+                  ],
+                ),
+              ],
+              const SizedBox(height: 20),
               Expanded(
                 child: ListView(
                   children: [
@@ -124,6 +143,7 @@ class ResultsScreen extends StatelessWidget {
                     MaterialPageRoute(
                       builder: (_) => QuizScreen(
                         category: category,
+                        stage: stage,
                         mode: mode,
                         playerNames: results.map((r) => r.name).toList(),
                       ),
@@ -138,10 +158,9 @@ class ResultsScreen extends StatelessWidget {
                 width: double.infinity,
                 height: 52,
                 child: OutlinedButton.icon(
-                  onPressed: () =>
-                      Navigator.popUntil(context, (route) => route.isFirst),
-                  icon: const Icon(Icons.home),
-                  label: const Text('Back to Home'),
+                  onPressed: () => Navigator.pop(context),
+                  icon: const Icon(Icons.list),
+                  label: const Text('Back to Stages'),
                 ),
               ),
             ],

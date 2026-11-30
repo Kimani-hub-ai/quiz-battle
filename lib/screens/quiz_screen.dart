@@ -10,12 +10,14 @@ import 'results_screen.dart';
 
 class QuizScreen extends StatefulWidget {
   final String category;
+  final String stage;
   final GameMode mode;
   final List<String> playerNames;
 
   const QuizScreen({
     super.key,
     required this.category,
+    required this.stage,
     required this.mode,
     required this.playerNames,
   });
@@ -54,7 +56,8 @@ class _QuizScreenState extends State<QuizScreen> {
 
   Future<void> _load() async {
     final qs = await DatabaseHelper.instance
-        .getQuestions(widget.category, limit: 10);
+        .getStageQuestions(widget.category, widget.stage, limit: 5);
+    await DatabaseHelper.instance.markSeen(qs.map((q) => q.id!).toList());
     if (!mounted) return;
     setState(() {
       _questions = qs;
@@ -154,12 +157,21 @@ class _QuizScreenState extends State<QuizScreen> {
         await DatabaseHelper.instance
             .insertScore(r, widget.mode.name, widget.category);
       }
+      if (widget.mode == GameMode.solo) {
+        await DatabaseHelper.instance.saveStageProgress(
+          widget.category,
+          widget.stage,
+          _results.first.correct,
+          _results.first.total,
+        );
+      }
       if (!mounted) return;
       Navigator.pushReplacement(
         context,
         MaterialPageRoute(
           builder: (_) => ResultsScreen(
             category: widget.category,
+            stage: widget.stage,
             mode: widget.mode,
             results: _results,
           ),
@@ -255,7 +267,7 @@ class _QuizScreenState extends State<QuizScreen> {
     if (_questions.isEmpty) {
       return Scaffold(
         appBar: AppBar(),
-        body: const Center(child: Text('No questions in this category yet.')),
+        body: const Center(child: Text('No questions in this stage yet.')),
       );
     }
 
@@ -267,7 +279,7 @@ class _QuizScreenState extends State<QuizScreen> {
     return Scaffold(
       appBar: AppBar(
         title: Text(
-            '${widget.category} · Q${_qIndex + 1}/${_questions.length}'),
+            '${widget.stage} · Q${_qIndex + 1}/${_questions.length}'),
       ),
       body: SafeArea(
         child: SingleChildScrollView(
@@ -283,7 +295,8 @@ class _QuizScreenState extends State<QuizScreen> {
                     label: Text(widget.playerNames[_playerIndex]),
                   ),
                   Chip(
-                    avatar: const Icon(Icons.star, size: 18, color: Colors.amber),
+                    avatar:
+                        const Icon(Icons.star, size: 18, color: Colors.amber),
                     label: Text('$_score',
                         style: const TextStyle(fontWeight: FontWeight.bold)),
                   ),

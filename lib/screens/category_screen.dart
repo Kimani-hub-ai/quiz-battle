@@ -1,8 +1,7 @@
 import 'package:flutter/material.dart';
 import '../db/database_helper.dart';
 import '../models/game_mode.dart';
-import '../widgets/name_dialog.dart';
-import 'quiz_screen.dart';
+import 'stage_screen.dart';
 
 class CategoryScreen extends StatelessWidget {
   final GameMode mode;
@@ -10,10 +9,8 @@ class CategoryScreen extends StatelessWidget {
 
   static const _palette = <MaterialColor>[
     Colors.orange,
-    Colors.teal,
-    Colors.pink,
-    Colors.indigo,
     Colors.cyan,
+    Colors.indigo,
     Colors.lime,
   ];
 
@@ -25,6 +22,14 @@ class CategoryScreen extends StatelessWidget {
         return Icons.science;
       case 'Tech':
         return Icons.computer;
+      case 'History':
+        return Icons.account_balance;
+      case 'Psychology':
+        return Icons.psychology;
+      case 'Geography':
+        return Icons.map;
+      case 'Health':
+        return Icons.favorite;
       default:
         return Icons.quiz;
     }
@@ -38,6 +43,14 @@ class CategoryScreen extends StatelessWidget {
         return Colors.green;
       case 'Tech':
         return Colors.deepPurple;
+      case 'History':
+        return Colors.brown;
+      case 'Psychology':
+        return Colors.pink;
+      case 'Geography':
+        return Colors.teal;
+      case 'Health':
+        return Colors.red;
       default:
         return _palette[index % _palette.length];
     }
@@ -46,18 +59,18 @@ class CategoryScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final title = mode == GameMode.solo
-        ? 'Solo: Pick a Category'
-        : 'Battle: Pick a Category';
+        ? 'Solo: Pick a Topic'
+        : 'Battle: Pick a Topic';
     return Scaffold(
       appBar: AppBar(title: Text(title)),
-      body: FutureBuilder<Map<String, int>>(
-        future: DatabaseHelper.instance.getCategoryCounts(),
+      body: FutureBuilder<List<Map<String, Object?>>>(
+        future: DatabaseHelper.instance.getCategorySummary(),
         builder: (context, snap) {
           if (snap.hasError) return Center(child: Text('Error: ${snap.error}'));
           if (!snap.hasData) {
             return const Center(child: CircularProgressIndicator());
           }
-          final entries = snap.data!.entries.toList();
+          final rows = snap.data!;
           return GridView.builder(
             padding: const EdgeInsets.all(16),
             gridDelegate: const SliverGridDelegateWithFixedCrossAxisCount(
@@ -66,10 +79,11 @@ class CategoryScreen extends StatelessWidget {
               crossAxisSpacing: 16,
               childAspectRatio: 0.95,
             ),
-            itemCount: entries.length,
+            itemCount: rows.length,
             itemBuilder: (context, i) {
-              final c = entries[i].key;
-              final count = entries[i].value;
+              final c = rows[i]['category'] as String;
+              final n = rows[i]['n'] as int;
+              final stages = rows[i]['stages'] as int;
               final color = _colorFor(c, i);
               return Material(
                 borderRadius: BorderRadius.circular(22),
@@ -85,25 +99,17 @@ class CategoryScreen extends StatelessWidget {
                   ),
                   child: InkWell(
                     borderRadius: BorderRadius.circular(22),
-                    onTap: () async {
-                      final names = await askPlayerNames(context, mode);
-                      if (names == null || !context.mounted) return;
-                      Navigator.push(
-                        context,
-                        MaterialPageRoute(
-                          builder: (_) => QuizScreen(
-                            category: c,
-                            mode: mode,
-                            playerNames: names,
-                          ),
-                        ),
-                      );
-                    },
+                    onTap: () => Navigator.push(
+                      context,
+                      MaterialPageRoute(
+                        builder: (_) => StageScreen(category: c, mode: mode),
+                      ),
+                    ),
                     child: Column(
                       mainAxisAlignment: MainAxisAlignment.center,
                       children: [
-                        Icon(_iconFor(c), size: 60, color: Colors.white),
-                        const SizedBox(height: 12),
+                        Icon(_iconFor(c), size: 56, color: Colors.white),
+                        const SizedBox(height: 10),
                         Text(
                           c,
                           style: const TextStyle(
@@ -113,11 +119,12 @@ class CategoryScreen extends StatelessWidget {
                           ),
                         ),
                         const SizedBox(height: 4),
-                        Text(
-                          '$count questions',
-                          style: const TextStyle(
-                              fontSize: 13, color: Colors.white70),
-                        ),
+                        Text('$stages ${stages == 1 ? 'stage' : 'stages'}',
+                            style: const TextStyle(
+                                fontSize: 13, color: Colors.white70)),
+                        Text('$n questions',
+                            style: const TextStyle(
+                                fontSize: 13, color: Colors.white70)),
                       ],
                     ),
                   ),

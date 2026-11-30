@@ -1,32 +1,9102 @@
 [
-  {"category":"General","text":"What is the capital of Kenya?","options":["Mombasa","Nairobi","Kisumu","Nakuru"],"correct":1,"time":15},
-  {"category":"General","text":"Which is the largest ocean on Earth?","options":["Atlantic","Indian","Arctic","Pacific"],"correct":3,"time":15},
-  {"category":"General","text":"How many continents are there?","options":["5","6","7","8"],"correct":2,"time":10},
-  {"category":"General","text":"Which mountain is the tallest in Africa?","options":["Mount Kenya","Kilimanjaro","Mount Elgon","Rwenzori"],"correct":1,"time":15},
-  {"category":"Science","text":"What gas do plants absorb from the air?","options":["Oxygen","Nitrogen","Carbon dioxide","Hydrogen"],"correct":2,"time":15},
-  {"category":"Science","text":"What is the chemical symbol for water?","options":["H2O","CO2","O2","NaCl"],"correct":0,"time":10},
-  {"category":"Science","text":"Which planet is known as the Red Planet?","options":["Venus","Mars","Jupiter","Mercury"],"correct":1,"time":10},
-  {"category":"Science","text":"What is the center of an atom called?","options":["Electron","Proton","Nucleus","Neutron"],"correct":2,"time":15},
-  {"category":"Tech","text":"What does CPU stand for?","options":["Central Processing Unit","Computer Personal Unit","Central Program Utility","Core Processing Unit"],"correct":0,"time":15},
-  {"category":"Tech","text":"Which language is used to style web pages?","options":["HTML","CSS","PHP","SQL"],"correct":1,"time":10},
-  {"category":"Tech","text":"What does RAM stand for?","options":["Read Access Memory","Random Access Memory","Run Active Memory","Rapid Access Module"],"correct":1,"time":15},
-  {"category":"Tech","text":"Which company created Flutter?","options":["Microsoft","Apple","Google","Meta"],"correct":2,"time":15},
-    {"category":"General","text":"Which country has the largest population in Africa?","options":["Kenya","Egypt","Nigeria","Ethiopia"],"correct":2,"time":15},
-  {"category":"General","text":"What is the longest river in Africa?","options":["Congo","Nile","Niger","Zambezi"],"correct":1,"time":15},
-  {"category":"General","text":"In which year did Kenya gain independence?","options":["1960","1963","1965","1970"],"correct":1,"time":15},
-  {"category":"General","text":"How many days are in a leap year?","options":["364","365","366","367"],"correct":2,"time":10},
-  {"category":"General","text":"Which is the smallest country in the world?","options":["Monaco","Vatican City","Malta","San Marino"],"correct":1,"time":15},
-  {"category":"General","text":"Which language has the most native speakers?","options":["English","Spanish","Hindi","Mandarin Chinese"],"correct":3,"time":15},
-  {"category":"Science","text":"What is the hardest natural substance?","options":["Gold","Iron","Diamond","Quartz"],"correct":2,"time":15},
-  {"category":"Science","text":"How many bones are in an adult human body?","options":["186","206","226","256"],"correct":1,"time":15},
-  {"category":"Science","text":"What force keeps us on the ground?","options":["Magnetism","Friction","Gravity","Inertia"],"correct":2,"time":10},
-  {"category":"Science","text":"Which blood cells fight infection?","options":["Red cells","White cells","Platelets","Plasma"],"correct":1,"time":15},
-  {"category":"Science","text":"What is the speed of light closest to?","options":["300,000 km/s","150,000 km/s","30,000 km/s","3,000 km/s"],"correct":0,"time":20},
-  {"category":"Science","text":"What is the boiling point of water at sea level?","options":["90°C","100°C","110°C","120°C"],"correct":1,"time":10},
-  {"category":"Tech","text":"What does HTTP stand for?","options":["HyperText Transfer Protocol","High Transfer Text Process","HyperText Transmission Program","Host Text Transfer Protocol"],"correct":0,"time":15},
-  {"category":"Tech","text":"Which language is Flutter written in?","options":["Java","Kotlin","Dart","Swift"],"correct":2,"time":15},
-  {"category":"Tech","text":"What does SQL stand for?","options":["Simple Query Language","Structured Query Language","Sequential Query Logic","Standard Quick Language"],"correct":1,"time":15},
-  {"category":"Tech","text":"Which of these is a version control system?","options":["Git","Gradle","Docker","Laravel"],"correct":0,"time":10},
-  {"category":"Tech","text":"What does the 'I' in IP address stand for?","options":["Internet","Internal","Interface","Integrated"],"correct":0,"time":15},
-  {"category":"Tech","text":"Which company makes the Android operating system?","options":["Apple","Google","Microsoft","Samsung"],"correct":1,"time":10}
+ {
+  "category": "General",
+  "stage": "Everyday Basics",
+  "text": "What is the capital of Kenya?",
+  "options": [
+   "Nakuru",
+   "Mombasa",
+   "Nairobi",
+   "Kisumu"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "General",
+  "stage": "Everyday Basics",
+  "text": "Which is the largest ocean on Earth?",
+  "options": [
+   "Atlantic",
+   "Indian",
+   "Arctic",
+   "Pacific"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "General",
+  "stage": "Everyday Basics",
+  "text": "How many continents are there?",
+  "options": [
+   "5",
+   "7",
+   "8",
+   "6"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "General",
+  "stage": "Everyday Basics",
+  "text": "How many days are in a week?",
+  "options": [
+   "8",
+   "6",
+   "7",
+   "5"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "General",
+  "stage": "Everyday Basics",
+  "text": "What color do you get by mixing blue and yellow?",
+  "options": [
+   "Orange",
+   "Green",
+   "Purple",
+   "Brown"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "General",
+  "stage": "Everyday Basics",
+  "text": "How many minutes are in an hour?",
+  "options": [
+   "100",
+   "120",
+   "60",
+   "30"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "General",
+  "stage": "Everyday Basics",
+  "text": "Which animal is known as the king of the jungle?",
+  "options": [
+   "Tiger",
+   "Leopard",
+   "Elephant",
+   "Lion"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "General",
+  "stage": "Everyday Basics",
+  "text": "How many months are in a year?",
+  "options": [
+   "13",
+   "12",
+   "11",
+   "10"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "General",
+  "stage": "Everyday Basics",
+  "text": "Which season follows winter in temperate regions?",
+  "options": [
+   "Summer",
+   "Autumn",
+   "Spring",
+   "Monsoon"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "General",
+  "stage": "Everyday Basics",
+  "text": "What is the opposite direction of north?",
+  "options": [
+   "East",
+   "Up",
+   "West",
+   "South"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "General",
+  "stage": "World Around Us",
+  "text": "How many legs does a spider have?",
+  "options": [
+   "4",
+   "8",
+   "6",
+   "10"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "General",
+  "stage": "World Around Us",
+  "text": "Which is the largest land animal?",
+  "options": [
+   "Hippopotamus",
+   "Rhinoceros",
+   "Giraffe",
+   "African elephant"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "General",
+  "stage": "World Around Us",
+  "text": "What do bees make?",
+  "options": [
+   "Cheese",
+   "Milk",
+   "Honey",
+   "Silk"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "General",
+  "stage": "World Around Us",
+  "text": "Which gas do humans need to breathe?",
+  "options": [
+   "Nitrogen",
+   "Hydrogen",
+   "Oxygen",
+   "Helium"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "General",
+  "stage": "World Around Us",
+  "text": "What is the largest planet in our solar system?",
+  "options": [
+   "Saturn",
+   "Earth",
+   "Neptune",
+   "Jupiter"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "General",
+  "stage": "World Around Us",
+  "text": "Which country is known as the Land of the Rising Sun?",
+  "options": [
+   "Japan",
+   "China",
+   "Thailand",
+   "South Korea"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "General",
+  "stage": "World Around Us",
+  "text": "What is frozen water called?",
+  "options": [
+   "Ice",
+   "Dew",
+   "Steam",
+   "Vapor"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "General",
+  "stage": "World Around Us",
+  "text": "How many colors are in a rainbow?",
+  "options": [
+   "8",
+   "7",
+   "5",
+   "6"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "General",
+  "stage": "World Around Us",
+  "text": "Which is the tallest animal?",
+  "options": [
+   "Camel",
+   "Giraffe",
+   "Ostrich",
+   "Elephant"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "General",
+  "stage": "World Around Us",
+  "text": "What is the main language spoken in Brazil?",
+  "options": [
+   "French",
+   "Spanish",
+   "English",
+   "Portuguese"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "General",
+  "stage": "Kenya & East Africa",
+  "text": "Which lake is the largest in Africa by area?",
+  "options": [
+   "Lake Victoria",
+   "Lake Turkana",
+   "Lake Tanganyika",
+   "Lake Malawi"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "General",
+  "stage": "Kenya & East Africa",
+  "text": "Which is the highest mountain in Kenya?",
+  "options": [
+   "Mount Elgon",
+   "Mount Kenya",
+   "Mount Suswa",
+   "Mount Longonot"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "General",
+  "stage": "Kenya & East Africa",
+  "text": "What is the currency of Kenya?",
+  "options": [
+   "Naira",
+   "Rand",
+   "Birr",
+   "Kenyan shilling"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "General",
+  "stage": "Kenya & East Africa",
+  "text": "Which city is Kenya's main seaport?",
+  "options": [
+   "Eldoret",
+   "Mombasa",
+   "Nakuru",
+   "Kisumu"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "General",
+  "stage": "Kenya & East Africa",
+  "text": "The Maasai Mara is famous for which annual event?",
+  "options": [
+   "Volcanic eruptions",
+   "Wildebeest migration",
+   "Whale watching",
+   "Locust swarms"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "General",
+  "stage": "Kenya & East Africa",
+  "text": "Mount Kilimanjaro is located in which country?",
+  "options": [
+   "Rwanda",
+   "Kenya",
+   "Uganda",
+   "Tanzania"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "General",
+  "stage": "Kenya & East Africa",
+  "text": "What is the capital of Uganda?",
+  "options": [
+   "Kampala",
+   "Entebbe",
+   "Kigali",
+   "Jinja"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "General",
+  "stage": "Kenya & East Africa",
+  "text": "Which ocean borders Kenya's coast?",
+  "options": [
+   "Indian Ocean",
+   "Atlantic Ocean",
+   "Pacific Ocean",
+   "Arctic Ocean"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "General",
+  "stage": "Kenya & East Africa",
+  "text": "Kenya's two official languages are English and:",
+  "options": [
+   "Luo",
+   "Kikuyu",
+   "Somali",
+   "Swahili"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "General",
+  "stage": "Kenya & East Africa",
+  "text": "What is the capital of Rwanda?",
+  "options": [
+   "Kampala",
+   "Kigali",
+   "Dodoma",
+   "Bujumbura"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "General",
+  "stage": "Africa",
+  "text": "Which is the largest country in Africa by area?",
+  "options": [
+   "Sudan",
+   "Nigeria",
+   "Democratic Republic of the Congo",
+   "Algeria"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "General",
+  "stage": "Africa",
+  "text": "Which river flows through Cairo?",
+  "options": [
+   "Nile",
+   "Congo",
+   "Niger",
+   "Zambezi"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "General",
+  "stage": "Africa",
+  "text": "Victoria Falls lies on which river?",
+  "options": [
+   "Orange",
+   "Nile",
+   "Zambezi",
+   "Limpopo"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "General",
+  "stage": "Africa",
+  "text": "What is the capital of Nigeria?",
+  "options": [
+   "Lagos",
+   "Ibadan",
+   "Abuja",
+   "Kano"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "General",
+  "stage": "Africa",
+  "text": "Which African country was never colonized apart from a brief Italian occupation?",
+  "options": [
+   "Kenya",
+   "Ghana",
+   "Ethiopia",
+   "Senegal"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "General",
+  "stage": "Africa",
+  "text": "Which desert covers much of northern Africa?",
+  "options": [
+   "Kalahari",
+   "Gobi",
+   "Sahara",
+   "Namib"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "General",
+  "stage": "Africa",
+  "text": "What is the capital of Ghana?",
+  "options": [
+   "Accra",
+   "Lagos",
+   "Kumasi",
+   "Dakar"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "General",
+  "stage": "Africa",
+  "text": "Which country is at the southern tip of the African mainland?",
+  "options": [
+   "Botswana",
+   "Namibia",
+   "Mozambique",
+   "South Africa"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "General",
+  "stage": "Africa",
+  "text": "Casablanca is a city in which country?",
+  "options": [
+   "Morocco",
+   "Tunisia",
+   "Algeria",
+   "Libya"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "General",
+  "stage": "Africa",
+  "text": "The African Union is headquartered in which city?",
+  "options": [
+   "Addis Ababa",
+   "Abuja",
+   "Cairo",
+   "Nairobi"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "General",
+  "stage": "Landmarks & Culture",
+  "text": "In which city is the Eiffel Tower?",
+  "options": [
+   "Paris",
+   "Rome",
+   "London",
+   "Berlin"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "General",
+  "stage": "Landmarks & Culture",
+  "text": "The Taj Mahal is in which country?",
+  "options": [
+   "Nepal",
+   "Bangladesh",
+   "India",
+   "Pakistan"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "General",
+  "stage": "Landmarks & Culture",
+  "text": "Which country built the Great Wall?",
+  "options": [
+   "India",
+   "Mongolia",
+   "China",
+   "Japan"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "General",
+  "stage": "Landmarks & Culture",
+  "text": "The Colosseum is in which city?",
+  "options": [
+   "Istanbul",
+   "Cairo",
+   "Rome",
+   "Athens"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "General",
+  "stage": "Landmarks & Culture",
+  "text": "Which festival is known as the festival of lights in India?",
+  "options": [
+   "Diwali",
+   "Eid",
+   "Navratri",
+   "Holi"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "General",
+  "stage": "Landmarks & Culture",
+  "text": "The Statue of Liberty stands in which city?",
+  "options": [
+   "Boston",
+   "Washington D.C.",
+   "Chicago",
+   "New York"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "General",
+  "stage": "Landmarks & Culture",
+  "text": "The Sydney Opera House is in which country?",
+  "options": [
+   "Australia",
+   "New Zealand",
+   "Canada",
+   "South Africa"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "General",
+  "stage": "Landmarks & Culture",
+  "text": "Which country is most famous for sushi?",
+  "options": [
+   "Korea",
+   "Japan",
+   "Thailand",
+   "Vietnam"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "General",
+  "stage": "Landmarks & Culture",
+  "text": "Christ the Redeemer overlooks which city?",
+  "options": [
+   "Rio de Janeiro",
+   "Sao Paulo",
+   "Lima",
+   "Buenos Aires"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "General",
+  "stage": "Landmarks & Culture",
+  "text": "The ancient city of Petra is in which country?",
+  "options": [
+   "Jordan",
+   "Syria",
+   "Egypt",
+   "Iraq"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "General",
+  "stage": "Language & Literature",
+  "text": "Who wrote Romeo and Juliet?",
+  "options": [
+   "Mark Twain",
+   "Jane Austen",
+   "Charles Dickens",
+   "William Shakespeare"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "General",
+  "stage": "Language & Literature",
+  "text": "Who wrote Things Fall Apart?",
+  "options": [
+   "Ngugi wa Thiong'o",
+   "Wole Soyinka",
+   "Chimamanda Ngozi Adichie",
+   "Chinua Achebe"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "General",
+  "stage": "Language & Literature",
+  "text": "Weep Not, Child was written by which Kenyan author?",
+  "options": [
+   "Meja Mwangi",
+   "Ngugi wa Thiong'o",
+   "Yvonne Owuor",
+   "Binyavanga Wainaina"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "General",
+  "stage": "Language & Literature",
+  "text": "A word with the opposite meaning of another is called a:",
+  "options": [
+   "Homonym",
+   "Acronym",
+   "Synonym",
+   "Antonym"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "General",
+  "stage": "Language & Literature",
+  "text": "In grammar, a noun is:",
+  "options": [
+   "An action word",
+   "A describing word",
+   "A joining word",
+   "A word naming a person, place or thing"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "General",
+  "stage": "Language & Literature",
+  "text": "Who wrote the novel 1984?",
+  "options": [
+   "Ray Bradbury",
+   "H.G. Wells",
+   "Aldous Huxley",
+   "George Orwell"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "General",
+  "stage": "Language & Literature",
+  "text": "Which writer created Sherlock Holmes?",
+  "options": [
+   "Edgar Allan Poe",
+   "Agatha Christie",
+   "Charles Dickens",
+   "Arthur Conan Doyle"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "General",
+  "stage": "Language & Literature",
+  "text": "Animal Farm is mainly a satire of:",
+  "options": [
+   "Totalitarian rule",
+   "Space travel",
+   "Zoo life",
+   "Farming methods"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "General",
+  "stage": "Language & Literature",
+  "text": "What is the study of word origins called?",
+  "options": [
+   "Etymology",
+   "Entomology",
+   "Phonetics",
+   "Ethology"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "General",
+  "stage": "Language & Literature",
+  "text": "Which Nigerian author won the 1986 Nobel Prize in Literature?",
+  "options": [
+   "Chinua Achebe",
+   "Ben Okri",
+   "Wole Soyinka",
+   "Chimamanda Adichie"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "General",
+  "stage": "Sports & Records",
+  "text": "How many players from one team are on a football pitch at once?",
+  "options": [
+   "11",
+   "10",
+   "9",
+   "12"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "General",
+  "stage": "Sports & Records",
+  "text": "Which country hosted the 2016 Summer Olympics?",
+  "options": [
+   "United Kingdom",
+   "Brazil",
+   "China",
+   "Japan"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "General",
+  "stage": "Sports & Records",
+  "text": "Which Kenyan ran the first unofficial sub-2-hour marathon in 2019?",
+  "options": [
+   "Kipchoge Keino",
+   "Paul Tergat",
+   "Eliud Kipchoge",
+   "David Rudisha"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "General",
+  "stage": "Sports & Records",
+  "text": "How often is the FIFA World Cup held?",
+  "options": [
+   "Every 5 years",
+   "Every 4 years",
+   "Every 2 years",
+   "Every 3 years"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "General",
+  "stage": "Sports & Records",
+  "text": "Which sport uses a shuttlecock?",
+  "options": [
+   "Squash",
+   "Tennis",
+   "Table tennis",
+   "Badminton"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "General",
+  "stage": "Sports & Records",
+  "text": "Which country has won the most FIFA World Cups?",
+  "options": [
+   "Argentina",
+   "Brazil",
+   "Italy",
+   "Germany"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "General",
+  "stage": "Sports & Records",
+  "text": "In which sport do you score a birdie?",
+  "options": [
+   "Cricket",
+   "Golf",
+   "Rugby",
+   "Baseball"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "General",
+  "stage": "Sports & Records",
+  "text": "How long is a marathon?",
+  "options": [
+   "42.195 km",
+   "26 km",
+   "50 km",
+   "40 km"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "General",
+  "stage": "Sports & Records",
+  "text": "Which Kenyan set the 800m world record of 1:40.91 in 2012?",
+  "options": [
+   "Asbel Kiprop",
+   "David Rudisha",
+   "Ezekiel Kemboi",
+   "Wilson Kipsang"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "General",
+  "stage": "Sports & Records",
+  "text": "How many rings are on the Olympic flag?",
+  "options": [
+   "4",
+   "5",
+   "7",
+   "6"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "General",
+  "stage": "Inventions & Discoveries",
+  "text": "Who invented the telephone?",
+  "options": [
+   "Nikola Tesla",
+   "Guglielmo Marconi",
+   "Alexander Graham Bell",
+   "Thomas Edison"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "General",
+  "stage": "Inventions & Discoveries",
+  "text": "Who discovered penicillin?",
+  "options": [
+   "Marie Curie",
+   "Joseph Lister",
+   "Alexander Fleming",
+   "Louis Pasteur"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "General",
+  "stage": "Inventions & Discoveries",
+  "text": "Who developed the theory of general relativity?",
+  "options": [
+   "Isaac Newton",
+   "Albert Einstein",
+   "Galileo Galilei",
+   "Niels Bohr"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "General",
+  "stage": "Inventions & Discoveries",
+  "text": "Who invented the World Wide Web?",
+  "options": [
+   "Vint Cerf",
+   "Steve Jobs",
+   "Bill Gates",
+   "Tim Berners-Lee"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "General",
+  "stage": "Inventions & Discoveries",
+  "text": "Who published the Principia describing the laws of motion in 1687?",
+  "options": [
+   "Copernicus",
+   "Galileo",
+   "Isaac Newton",
+   "Kepler"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "General",
+  "stage": "Inventions & Discoveries",
+  "text": "The Wright brothers are famous for inventing the first successful:",
+  "options": [
+   "Airplane",
+   "Helicopter",
+   "Car",
+   "Parachute"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "General",
+  "stage": "Inventions & Discoveries",
+  "text": "Which inventor is credited with the first practical commercial light bulb?",
+  "options": [
+   "Nikola Tesla",
+   "Michael Faraday",
+   "Thomas Edison",
+   "Alexander Bell"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "General",
+  "stage": "Inventions & Discoveries",
+  "text": "Who discovered the elements polonium and radium?",
+  "options": [
+   "Ada Lovelace",
+   "Rosalind Franklin",
+   "Lise Meitner",
+   "Marie Curie"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "General",
+  "stage": "Inventions & Discoveries",
+  "text": "Who is considered the first computer programmer?",
+  "options": [
+   "Alan Turing",
+   "Ada Lovelace",
+   "Charles Babbage",
+   "Grace Hopper"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "General",
+  "stage": "Inventions & Discoveries",
+  "text": "In which year did the first iPhone launch?",
+  "options": [
+   "2004",
+   "2007",
+   "2010",
+   "2012"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "General",
+  "stage": "Politics & Institutions",
+  "text": "How many permanent members does the UN Security Council have?",
+  "options": [
+   "5",
+   "3",
+   "10",
+   "15"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "General",
+  "stage": "Politics & Institutions",
+  "text": "Where is the UN headquarters?",
+  "options": [
+   "Geneva",
+   "London",
+   "Paris",
+   "New York City"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "General",
+  "stage": "Politics & Institutions",
+  "text": "What does WHO stand for?",
+  "options": [
+   "World Hope Organization",
+   "World Health Organization",
+   "Worldwide Health Office",
+   "World Humanitarian Order"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "General",
+  "stage": "Politics & Institutions",
+  "text": "In which year was the United Nations founded?",
+  "options": [
+   "1955",
+   "1919",
+   "1945",
+   "1939"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "General",
+  "stage": "Politics & Institutions",
+  "text": "Most Commonwealth countries were formerly part of the:",
+  "options": [
+   "Soviet Union",
+   "French Empire",
+   "British Empire",
+   "Roman Empire"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "General",
+  "stage": "Politics & Institutions",
+  "text": "What does GDP measure?",
+  "options": [
+   "Number of exports only",
+   "Total value of goods and services produced",
+   "A country's population",
+   "Tax collected"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "General",
+  "stage": "Politics & Institutions",
+  "text": "Which US founding document begins with the words We the People?",
+  "options": [
+   "Magna Carta",
+   "Bill of Rights",
+   "The Constitution",
+   "Declaration of Independence"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "General",
+  "stage": "Politics & Institutions",
+  "text": "What does NATO stand for?",
+  "options": [
+   "North American Trade Organization",
+   "National Army Treaty Organization",
+   "New Atlantic Treaty Order",
+   "North Atlantic Treaty Organization"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "General",
+  "stage": "Politics & Institutions",
+  "text": "In which city is the International Criminal Court based?",
+  "options": [
+   "The Hague",
+   "Vienna",
+   "Brussels",
+   "Geneva"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "General",
+  "stage": "Politics & Institutions",
+  "text": "A government led by a king or queen is called a:",
+  "options": [
+   "Republic",
+   "Theocracy",
+   "Monarchy",
+   "Oligarchy"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "General",
+  "stage": "Brain Teasers",
+  "text": "Which is the only continent with land in all four hemispheres?",
+  "options": [
+   "Asia",
+   "South America",
+   "Europe",
+   "Africa"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "General",
+  "stage": "Brain Teasers",
+  "text": "What is the longest bone in the human body?",
+  "options": [
+   "Humerus",
+   "Femur",
+   "Spine",
+   "Tibia"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "General",
+  "stage": "Brain Teasers",
+  "text": "In Roman numerals, what does D represent?",
+  "options": [
+   "100",
+   "1000",
+   "500",
+   "50"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "General",
+  "stage": "Brain Teasers",
+  "text": "How many seconds are in one day?",
+  "options": [
+   "43,200",
+   "86,400",
+   "100,000",
+   "3,600"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "General",
+  "stage": "Brain Teasers",
+  "text": "Which is the only mammal capable of true sustained flight?",
+  "options": [
+   "Bat",
+   "Colugo",
+   "Flying squirrel",
+   "Sugar glider"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "General",
+  "stage": "Brain Teasers",
+  "text": "What is the smallest perfect number?",
+  "options": [
+   "8",
+   "28",
+   "6",
+   "4"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "General",
+  "stage": "Brain Teasers",
+  "text": "What is the capital of Switzerland?",
+  "options": [
+   "Bern",
+   "Zurich",
+   "Geneva",
+   "Basel"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "General",
+  "stage": "Brain Teasers",
+  "text": "Which country spans the most time zones including its overseas territories?",
+  "options": [
+   "China",
+   "France",
+   "United States",
+   "Russia"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "General",
+  "stage": "Brain Teasers",
+  "text": "Swahili belongs to which language family?",
+  "options": [
+   "Indo-European",
+   "Austronesian",
+   "Semitic",
+   "Bantu"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "General",
+  "stage": "Brain Teasers",
+  "text": "Which is the lightest chemical element?",
+  "options": [
+   "Helium",
+   "Lithium",
+   "Oxygen",
+   "Hydrogen"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Science",
+  "stage": "Science Basics",
+  "text": "What is the chemical formula of water?",
+  "options": [
+   "O2",
+   "H2O",
+   "NaCl",
+   "CO2"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Science",
+  "stage": "Science Basics",
+  "text": "Which planet is known as the Red Planet?",
+  "options": [
+   "Mercury",
+   "Jupiter",
+   "Venus",
+   "Mars"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Science",
+  "stage": "Science Basics",
+  "text": "What do plants need to make food by photosynthesis?",
+  "options": [
+   "Moonlight",
+   "Sand",
+   "Wind",
+   "Sunlight"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Science",
+  "stage": "Science Basics",
+  "text": "What state of matter is steam?",
+  "options": [
+   "Solid",
+   "Plasma",
+   "Gas",
+   "Liquid"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Science",
+  "stage": "Science Basics",
+  "text": "Which organ pumps blood around the body?",
+  "options": [
+   "Brain",
+   "Lungs",
+   "Liver",
+   "Heart"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Science",
+  "stage": "Science Basics",
+  "text": "What is at the center of our solar system?",
+  "options": [
+   "The Moon",
+   "Earth",
+   "Jupiter",
+   "The Sun"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Science",
+  "stage": "Science Basics",
+  "text": "Which force pulls objects towards Earth?",
+  "options": [
+   "Magnetism",
+   "Gravity",
+   "Electricity",
+   "Friction"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Science",
+  "stage": "Science Basics",
+  "text": "How many planets are in our solar system?",
+  "options": [
+   "8",
+   "10",
+   "9",
+   "7"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "Science",
+  "stage": "Science Basics",
+  "text": "At what temperature does water boil at sea level?",
+  "options": [
+   "100°C",
+   "120°C",
+   "110°C",
+   "90°C"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "Science",
+  "stage": "Science Basics",
+  "text": "Which organs do we use to see?",
+  "options": [
+   "Nose",
+   "Eyes",
+   "Skin",
+   "Ears"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Science",
+  "stage": "Living Things",
+  "text": "Which part of a plant absorbs water from the soil?",
+  "options": [
+   "Flowers",
+   "Leaves",
+   "Roots",
+   "Stem"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Science",
+  "stage": "Living Things",
+  "text": "What do herbivores eat?",
+  "options": [
+   "Both plants and meat",
+   "Plants",
+   "Meat",
+   "Insects"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Science",
+  "stage": "Living Things",
+  "text": "Which animal group do frogs belong to?",
+  "options": [
+   "Mammals",
+   "Amphibians",
+   "Fish",
+   "Reptiles"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Science",
+  "stage": "Living Things",
+  "text": "What is the change from caterpillar to butterfly called?",
+  "options": [
+   "Metamorphosis",
+   "Evolution",
+   "Photosynthesis",
+   "Migration"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "Science",
+  "stage": "Living Things",
+  "text": "Which gas do plants release during photosynthesis?",
+  "options": [
+   "Nitrogen",
+   "Carbon dioxide",
+   "Methane",
+   "Oxygen"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Science",
+  "stage": "Living Things",
+  "text": "Which of these is a mammal?",
+  "options": [
+   "Crocodile",
+   "Whale",
+   "Frog",
+   "Shark"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Science",
+  "stage": "Living Things",
+  "text": "What is the green pigment in leaves called?",
+  "options": [
+   "Melanin",
+   "Hemoglobin",
+   "Chlorophyll",
+   "Keratin"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Science",
+  "stage": "Living Things",
+  "text": "What is a baby kangaroo called?",
+  "options": [
+   "Calf",
+   "Joey",
+   "Cub",
+   "Kit"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Science",
+  "stage": "Living Things",
+  "text": "Animals with a backbone are called:",
+  "options": [
+   "Arthropods",
+   "Molluscs",
+   "Vertebrates",
+   "Invertebrates"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Science",
+  "stage": "Living Things",
+  "text": "Animals that eat both plants and meat are called:",
+  "options": [
+   "Omnivores",
+   "Carnivores",
+   "Herbivores",
+   "Decomposers"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "Science",
+  "stage": "Earth & Space",
+  "text": "What is the name of our galaxy?",
+  "options": [
+   "The Milky Way",
+   "Triangulum",
+   "Whirlpool",
+   "Andromeda"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "Science",
+  "stage": "Earth & Space",
+  "text": "On which layer of Earth do we live?",
+  "options": [
+   "The inner core",
+   "The mantle",
+   "The outer core",
+   "The crust"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Science",
+  "stage": "Earth & Space",
+  "text": "What causes day and night?",
+  "options": [
+   "Ocean currents",
+   "The Moon's orbit",
+   "Earth's orbit around the Sun",
+   "Earth's rotation"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Science",
+  "stage": "Earth & Space",
+  "text": "Which planet has the most visible rings?",
+  "options": [
+   "Mars",
+   "Saturn",
+   "Mercury",
+   "Venus"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Science",
+  "stage": "Earth & Space",
+  "text": "How long does Earth take to orbit the Sun?",
+  "options": [
+   "About 365 days",
+   "About 24 hours",
+   "About 30 days",
+   "About 700 days"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "Science",
+  "stage": "Earth & Space",
+  "text": "What is Earth's natural satellite?",
+  "options": [
+   "Phobos",
+   "Titan",
+   "Europa",
+   "The Moon"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Science",
+  "stage": "Earth & Space",
+  "text": "Rock formed from cooled lava or magma is called:",
+  "options": [
+   "Metamorphic",
+   "Sedimentary",
+   "Organic",
+   "Igneous"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Science",
+  "stage": "Earth & Space",
+  "text": "Which star is closest to Earth?",
+  "options": [
+   "Proxima Centauri",
+   "Polaris",
+   "The Sun",
+   "Sirius"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Science",
+  "stage": "Earth & Space",
+  "text": "What mainly causes ocean tides?",
+  "options": [
+   "Ocean salt",
+   "Wind",
+   "The Moon's gravity",
+   "Earth's magnetic field"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Science",
+  "stage": "Earth & Space",
+  "text": "Which planet is closest to the Sun?",
+  "options": [
+   "Mars",
+   "Mercury",
+   "Venus",
+   "Earth"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Science",
+  "stage": "Chemistry Basics",
+  "text": "What is the chemical symbol for gold?",
+  "options": [
+   "Au",
+   "Ag",
+   "Go",
+   "Gd"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "Science",
+  "stage": "Chemistry Basics",
+  "text": "What is the chemical name of table salt?",
+  "options": [
+   "Calcium carbonate",
+   "Sodium carbonate",
+   "Potassium chloride",
+   "Sodium chloride"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Science",
+  "stage": "Chemistry Basics",
+  "text": "What is the most abundant gas in Earth's atmosphere?",
+  "options": [
+   "Carbon dioxide",
+   "Nitrogen",
+   "Argon",
+   "Oxygen"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Science",
+  "stage": "Chemistry Basics",
+  "text": "Which particle has a negative charge?",
+  "options": [
+   "Proton",
+   "Nucleus",
+   "Electron",
+   "Neutron"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Science",
+  "stage": "Chemistry Basics",
+  "text": "What is the pH of a neutral solution?",
+  "options": [
+   "0",
+   "14",
+   "7",
+   "1"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Science",
+  "stage": "Chemistry Basics",
+  "text": "Which element has atomic number 1?",
+  "options": [
+   "Oxygen",
+   "Carbon",
+   "Helium",
+   "Hydrogen"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Science",
+  "stage": "Chemistry Basics",
+  "text": "What is H2SO4?",
+  "options": [
+   "Nitric acid",
+   "Hydrochloric acid",
+   "Sulfuric acid",
+   "Acetic acid"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Science",
+  "stage": "Chemistry Basics",
+  "text": "Which metal is liquid at room temperature?",
+  "options": [
+   "Tin",
+   "Mercury",
+   "Lead",
+   "Zinc"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Science",
+  "stage": "Chemistry Basics",
+  "text": "Rusting of iron is an example of a:",
+  "options": [
+   "Physical change",
+   "State change",
+   "Nuclear change",
+   "Chemical change"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Science",
+  "stage": "Chemistry Basics",
+  "text": "What is the chemical symbol for sodium?",
+  "options": [
+   "So",
+   "S",
+   "N",
+   "Na"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Science",
+  "stage": "Physics Basics",
+  "text": "What is the SI unit of force?",
+  "options": [
+   "Joule",
+   "Watt",
+   "Pascal",
+   "Newton"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Science",
+  "stage": "Physics Basics",
+  "text": "Sound cannot travel through:",
+  "options": [
+   "A vacuum",
+   "Water",
+   "Steel",
+   "Air"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "Science",
+  "stage": "Physics Basics",
+  "text": "What is the speed of light in a vacuum, roughly?",
+  "options": [
+   "300,000 km/s",
+   "30,000 km/s",
+   "3,000,000 km/s",
+   "3,000 km/s"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "Science",
+  "stage": "Physics Basics",
+  "text": "What type of energy does a moving object have?",
+  "options": [
+   "Kinetic energy",
+   "Chemical energy",
+   "Nuclear energy",
+   "Potential energy"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "Science",
+  "stage": "Physics Basics",
+  "text": "What is the unit of electrical resistance?",
+  "options": [
+   "Ampere",
+   "Watt",
+   "Volt",
+   "Ohm"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Science",
+  "stage": "Physics Basics",
+  "text": "Which color of visible light bends the most in a prism?",
+  "options": [
+   "Red",
+   "Green",
+   "Yellow",
+   "Violet"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Science",
+  "stage": "Physics Basics",
+  "text": "What does a thermometer measure?",
+  "options": [
+   "Speed",
+   "Pressure",
+   "Temperature",
+   "Mass"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Science",
+  "stage": "Physics Basics",
+  "text": "Which law states every action has an equal and opposite reaction?",
+  "options": [
+   "Boyle's law",
+   "Newton's first law",
+   "Ohm's law",
+   "Newton's third law"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Science",
+  "stage": "Physics Basics",
+  "text": "What is the SI unit of energy?",
+  "options": [
+   "Joule",
+   "Newton",
+   "Watt",
+   "Hertz"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "Science",
+  "stage": "Physics Basics",
+  "text": "Which type of mirror gives a wide field of view on a car's side?",
+  "options": [
+   "Concave",
+   "Convex",
+   "Parabolic",
+   "Plane"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Science",
+  "stage": "Human Biology",
+  "text": "How many bones are in an adult human body?",
+  "options": [
+   "226",
+   "206",
+   "256",
+   "186"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Science",
+  "stage": "Human Biology",
+  "text": "Which part of the brain controls balance and coordination?",
+  "options": [
+   "Cerebellum",
+   "Medulla",
+   "Thalamus",
+   "Cerebrum"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "Science",
+  "stage": "Human Biology",
+  "text": "What is the largest organ of the human body?",
+  "options": [
+   "Liver",
+   "Intestine",
+   "Lungs",
+   "Skin"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Science",
+  "stage": "Human Biology",
+  "text": "Which blood cells carry oxygen?",
+  "options": [
+   "Plasma",
+   "White blood cells",
+   "Platelets",
+   "Red blood cells"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Science",
+  "stage": "Human Biology",
+  "text": "What is the main function of the kidneys?",
+  "options": [
+   "Pump blood",
+   "Digest food",
+   "Filter blood and make urine",
+   "Store bile"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Science",
+  "stage": "Human Biology",
+  "text": "Which vitamin is made in the skin with sunlight?",
+  "options": [
+   "Vitamin B12",
+   "Vitamin A",
+   "Vitamin C",
+   "Vitamin D"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Science",
+  "stage": "Human Biology",
+  "text": "Which tube connects the mouth to the stomach?",
+  "options": [
+   "Trachea",
+   "Esophagus",
+   "Larynx",
+   "Intestine"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Science",
+  "stage": "Human Biology",
+  "text": "How many chromosomes do humans normally have?",
+  "options": [
+   "48",
+   "23",
+   "46",
+   "44"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Science",
+  "stage": "Human Biology",
+  "text": "Which organ produces bile?",
+  "options": [
+   "Stomach",
+   "Spleen",
+   "Liver",
+   "Pancreas"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Science",
+  "stage": "Human Biology",
+  "text": "What is the main job of white blood cells?",
+  "options": [
+   "Clot blood",
+   "Carry oxygen",
+   "Fight infection",
+   "Make hormones"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Science",
+  "stage": "Genetics & Evolution",
+  "text": "Who proposed the theory of evolution by natural selection?",
+  "options": [
+   "Charles Darwin",
+   "Carl Linnaeus",
+   "Gregor Mendel",
+   "Louis Pasteur"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "Science",
+  "stage": "Genetics & Evolution",
+  "text": "Which molecule carries genetic information?",
+  "options": [
+   "Glucose",
+   "Lipid",
+   "DNA",
+   "ATP"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Science",
+  "stage": "Genetics & Evolution",
+  "text": "Who is known as the father of genetics?",
+  "options": [
+   "James Watson",
+   "Gregor Mendel",
+   "Francis Crick",
+   "Charles Darwin"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Science",
+  "stage": "Genetics & Evolution",
+  "text": "What is the shape of the DNA molecule?",
+  "options": [
+   "Sphere",
+   "Triple helix",
+   "Single strand",
+   "Double helix"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Science",
+  "stage": "Genetics & Evolution",
+  "text": "In DNA, adenine pairs with:",
+  "options": [
+   "Uracil",
+   "Cytosine",
+   "Guanine",
+   "Thymine"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Science",
+  "stage": "Genetics & Evolution",
+  "text": "A gene is a segment of:",
+  "options": [
+   "Fat",
+   "Carbohydrate",
+   "DNA",
+   "Protein"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Science",
+  "stage": "Genetics & Evolution",
+  "text": "What is a dominant allele?",
+  "options": [
+   "One that never shows",
+   "One found only in males",
+   "One that is always rare",
+   "One that shows even if only one copy is present"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Science",
+  "stage": "Genetics & Evolution",
+  "text": "Which ship carried Darwin on his famous voyage?",
+  "options": [
+   "Mayflower",
+   "HMS Beagle",
+   "Endeavour",
+   "HMS Victory"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Science",
+  "stage": "Genetics & Evolution",
+  "text": "What is a mutation?",
+  "options": [
+   "A kind of protein",
+   "A type of cell",
+   "A change in DNA sequence",
+   "A hormone"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Science",
+  "stage": "Genetics & Evolution",
+  "text": "Humans and chimpanzees share a recent:",
+  "options": [
+   "Habitat only",
+   "Common ancestor",
+   "Language",
+   "Diet only"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Science",
+  "stage": "Chemistry Deeper",
+  "text": "What is Avogadro's number approximately?",
+  "options": [
+   "3.14 × 10^8",
+   "1.6 × 10^-19",
+   "9.8 × 10^1",
+   "6.02 × 10^23"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Science",
+  "stage": "Chemistry Deeper",
+  "text": "Which type of bond involves sharing electrons?",
+  "options": [
+   "Covalent",
+   "Metallic",
+   "Ionic",
+   "Van der Waals"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "Science",
+  "stage": "Chemistry Deeper",
+  "text": "Which gas is released when zinc reacts with hydrochloric acid?",
+  "options": [
+   "Chlorine",
+   "Hydrogen",
+   "Nitrogen",
+   "Oxygen"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Science",
+  "stage": "Chemistry Deeper",
+  "text": "Which is the most electronegative element?",
+  "options": [
+   "Nitrogen",
+   "Oxygen",
+   "Chlorine",
+   "Fluorine"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Science",
+  "stage": "Chemistry Deeper",
+  "text": "Noble gases are known for being:",
+  "options": [
+   "Liquid at room temperature",
+   "Unreactive",
+   "Metals",
+   "Highly explosive"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Science",
+  "stage": "Chemistry Deeper",
+  "text": "What is the atomic number of carbon?",
+  "options": [
+   "14",
+   "8",
+   "6",
+   "12"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Science",
+  "stage": "Chemistry Deeper",
+  "text": "Which acid is found in the human stomach?",
+  "options": [
+   "Citric acid",
+   "Sulfuric acid",
+   "Acetic acid",
+   "Hydrochloric acid"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Science",
+  "stage": "Chemistry Deeper",
+  "text": "What does a catalyst do?",
+  "options": [
+   "Changes the pH",
+   "Is fully consumed",
+   "Slows a reaction",
+   "Speeds up a reaction without being used up"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Science",
+  "stage": "Chemistry Deeper",
+  "text": "The alkali metals are found in which group of the periodic table?",
+  "options": [
+   "Group 2",
+   "Group 18",
+   "Group 17",
+   "Group 1"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Science",
+  "stage": "Chemistry Deeper",
+  "text": "What is the chemical formula of methane?",
+  "options": [
+   "CH4",
+   "CO2",
+   "CH3OH",
+   "C2H6"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "Science",
+  "stage": "Modern Physics",
+  "text": "Who proposed the uncertainty principle?",
+  "options": [
+   "Max Planck",
+   "Erwin Schrodinger",
+   "Niels Bohr",
+   "Werner Heisenberg"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Science",
+  "stage": "Modern Physics",
+  "text": "What does E=mc² describe?",
+  "options": [
+   "Gravity",
+   "Wave speed",
+   "Electric current",
+   "Mass–energy equivalence"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Science",
+  "stage": "Modern Physics",
+  "text": "The Higgs boson is associated with giving particles:",
+  "options": [
+   "Spin",
+   "Mass",
+   "Charge",
+   "Color"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Science",
+  "stage": "Modern Physics",
+  "text": "Which scientist discovered the electron in 1897?",
+  "options": [
+   "Ernest Rutherford",
+   "Niels Bohr",
+   "J.J. Thomson",
+   "James Chadwick"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Science",
+  "stage": "Modern Physics",
+  "text": "What is the SI unit of frequency?",
+  "options": [
+   "Hertz",
+   "Pascal",
+   "Tesla",
+   "Watt"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "Science",
+  "stage": "Modern Physics",
+  "text": "What is absolute zero in Celsius?",
+  "options": [
+   "-373°C",
+   "-273.15°C",
+   "-100°C",
+   "0°C"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Science",
+  "stage": "Modern Physics",
+  "text": "The bending of light by massive objects is predicted by:",
+  "options": [
+   "General relativity",
+   "Quantum tunneling",
+   "The Doppler effect",
+   "Ohm's law"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "Science",
+  "stage": "Modern Physics",
+  "text": "The Large Hadron Collider is located near which city?",
+  "options": [
+   "Paris",
+   "Vienna",
+   "Berlin",
+   "Geneva"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Science",
+  "stage": "Modern Physics",
+  "text": "What does a black hole's event horizon mark?",
+  "options": [
+   "The star's surface",
+   "Its magnetic field",
+   "Its core",
+   "The point of no return"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Science",
+  "stage": "Modern Physics",
+  "text": "The half-life of a radioactive substance is the time for:",
+  "options": [
+   "Half the atoms to decay",
+   "Its total lifespan",
+   "It to double",
+   "It to evaporate"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "Science",
+  "stage": "Advanced Science",
+  "text": "What is the powerhouse of the cell?",
+  "options": [
+   "Nucleus",
+   "Golgi apparatus",
+   "Mitochondria",
+   "Ribosome"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Science",
+  "stage": "Advanced Science",
+  "text": "Which organelle makes proteins?",
+  "options": [
+   "Centriole",
+   "Vacuole",
+   "Lysosome",
+   "Ribosome"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Science",
+  "stage": "Advanced Science",
+  "text": "Cell division that produces gametes is called:",
+  "options": [
+   "Mitosis",
+   "Budding",
+   "Binary fission",
+   "Meiosis"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Science",
+  "stage": "Advanced Science",
+  "text": "CRISPR is mainly used for:",
+  "options": [
+   "Gene editing",
+   "Making vaccines only",
+   "Cloning animals only",
+   "Imaging cells"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "Science",
+  "stage": "Advanced Science",
+  "text": "What is the approximate age of the universe?",
+  "options": [
+   "13.8 billion years",
+   "1 million years",
+   "4.5 billion years",
+   "100 billion years"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "Science",
+  "stage": "Advanced Science",
+  "text": "What is the most abundant element in the Sun?",
+  "options": [
+   "Helium",
+   "Carbon",
+   "Oxygen",
+   "Hydrogen"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Science",
+  "stage": "Advanced Science",
+  "text": "Which scale is the modern standard for earthquake magnitude?",
+  "options": [
+   "Kelvin",
+   "Beaufort",
+   "Moment magnitude",
+   "Mohs"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Science",
+  "stage": "Advanced Science",
+  "text": "What does ATP stand for?",
+  "options": [
+   "Atomic transfer protein",
+   "Amino triphosphate",
+   "Adenine tri-phosphorus",
+   "Adenosine triphosphate"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Science",
+  "stage": "Advanced Science",
+  "text": "What is the SI base unit for amount of substance?",
+  "options": [
+   "Kelvin",
+   "Gram",
+   "Candela",
+   "Mole"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Science",
+  "stage": "Advanced Science",
+  "text": "Entropy is a measure of:",
+  "options": [
+   "Charge",
+   "Disorder",
+   "Speed",
+   "Mass"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Tech",
+  "stage": "Tech Basics",
+  "text": "What does PC stand for?",
+  "options": [
+   "Portable Chip",
+   "Power Computer",
+   "Personal Computer",
+   "Public Console"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Tech",
+  "stage": "Tech Basics",
+  "text": "Which device is used to type text?",
+  "options": [
+   "Keyboard",
+   "Printer",
+   "Speaker",
+   "Monitor"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "Tech",
+  "stage": "Tech Basics",
+  "text": "What is the brain of the computer called?",
+  "options": [
+   "Monitor",
+   "RAM",
+   "CPU",
+   "Hard drive"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Tech",
+  "stage": "Tech Basics",
+  "text": "Which company makes the iPhone?",
+  "options": [
+   "Nokia",
+   "Samsung",
+   "Google",
+   "Apple"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Tech",
+  "stage": "Tech Basics",
+  "text": "What does USB stand for?",
+  "options": [
+   "Universal Serial Bus",
+   "Universal Storage Box",
+   "Unified Serial Block",
+   "United System Bus"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "Tech",
+  "stage": "Tech Basics",
+  "text": "What is a computer mouse used for?",
+  "options": [
+   "Printing",
+   "Cooling",
+   "Pointing and clicking",
+   "Storing data"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Tech",
+  "stage": "Tech Basics",
+  "text": "Which key deletes characters to the left of the cursor?",
+  "options": [
+   "Tab",
+   "Shift",
+   "Enter",
+   "Backspace"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Tech",
+  "stage": "Tech Basics",
+  "text": "What does Wi-Fi let you do?",
+  "options": [
+   "Print paper",
+   "Connect wirelessly to a network",
+   "Charge a phone",
+   "Scan images"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Tech",
+  "stage": "Tech Basics",
+  "text": "What does the shortcut Ctrl+C usually do?",
+  "options": [
+   "Copy",
+   "Close",
+   "Cut",
+   "Create"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "Tech",
+  "stage": "Tech Basics",
+  "text": "What does www stand for?",
+  "options": [
+   "Web World Window",
+   "World Web Wire",
+   "World Wide Web",
+   "Wide World Web"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Tech",
+  "stage": "Internet & Web",
+  "text": "What does URL stand for?",
+  "options": [
+   "User Resource Locator",
+   "Unified Resource Line",
+   "Universal Remote Link",
+   "Uniform Resource Locator"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Tech",
+  "stage": "Internet & Web",
+  "text": "Which language structures the content of web pages?",
+  "options": [
+   "CSS",
+   "Python",
+   "HTML",
+   "SQL"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Tech",
+  "stage": "Internet & Web",
+  "text": "What does CSS control?",
+  "options": [
+   "Networking",
+   "Databases",
+   "Servers",
+   "Styling"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Tech",
+  "stage": "Internet & Web",
+  "text": "Which of these is a web browser?",
+  "options": [
+   "Excel",
+   "Firefox",
+   "Linux",
+   "Windows"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Tech",
+  "stage": "Internet & Web",
+  "text": "What does HTTPS add over HTTP?",
+  "options": [
+   "Colors",
+   "Encryption",
+   "Speed only",
+   "Images"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Tech",
+  "stage": "Internet & Web",
+  "text": "Which company created the Chrome browser?",
+  "options": [
+   "Google",
+   "Mozilla",
+   "Microsoft",
+   "Apple"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "Tech",
+  "stage": "Internet & Web",
+  "text": "What is an email attachment?",
+  "options": [
+   "A virus",
+   "A web page",
+   "A password",
+   "A file sent with the message"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Tech",
+  "stage": "Internet & Web",
+  "text": "What is a search engine?",
+  "options": [
+   "A cable",
+   "A computer part",
+   "A type of virus",
+   "A tool to find information online"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Tech",
+  "stage": "Internet & Web",
+  "text": "What does IP stand for in IP address?",
+  "options": [
+   "Interface Program",
+   "Instant Packet",
+   "Internet Protocol",
+   "Internal Port"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Tech",
+  "stage": "Internet & Web",
+  "text": "What does it mean to download a file?",
+  "options": [
+   "Copy data from the internet to your device",
+   "Send a message",
+   "Delete a file",
+   "Shut down"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "Tech",
+  "stage": "Hardware",
+  "text": "What does RAM stand for?",
+  "options": [
+   "Random Access Memory",
+   "Run Active Memory",
+   "Rapid Access Module",
+   "Read Access Memory"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "Tech",
+  "stage": "Hardware",
+  "text": "Which component stores data permanently?",
+  "options": [
+   "Registers",
+   "RAM",
+   "Cache",
+   "Hard drive or SSD"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Tech",
+  "stage": "Hardware",
+  "text": "What does GPU stand for?",
+  "options": [
+   "Grid Processing Utility",
+   "Graphics Processing Unit",
+   "Graphic Power Unit",
+   "General Program Unit"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Tech",
+  "stage": "Hardware",
+  "text": "What is the motherboard?",
+  "options": [
+   "A cooling fan",
+   "A power cable",
+   "A type of screen",
+   "The main circuit board"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Tech",
+  "stage": "Hardware",
+  "text": "Which unit is larger: a gigabyte or a megabyte?",
+  "options": [
+   "Megabyte",
+   "Gigabyte",
+   "They are equal",
+   "Kilobyte"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Tech",
+  "stage": "Hardware",
+  "text": "How many bits are in a byte?",
+  "options": [
+   "2",
+   "8",
+   "4",
+   "16"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Tech",
+  "stage": "Hardware",
+  "text": "What does SSD stand for?",
+  "options": [
+   "System Storage Device",
+   "Static Storage Drive",
+   "Solid State Drive",
+   "Super Speed Disk"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Tech",
+  "stage": "Hardware",
+  "text": "Which port commonly carries both video and audio to a monitor?",
+  "options": [
+   "HDMI",
+   "SIM",
+   "Ethernet",
+   "Audio jack"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "Tech",
+  "stage": "Hardware",
+  "text": "What does PSU stand for?",
+  "options": [
+   "Power Supply Unit",
+   "Power Storage Unit",
+   "Processor Speed Unit",
+   "Primary System Update"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "Tech",
+  "stage": "Hardware",
+  "text": "What does a CPU core do?",
+  "options": [
+   "Stores files",
+   "Executes instructions",
+   "Displays images",
+   "Cools the PC"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Tech",
+  "stage": "Programming Basics",
+  "text": "What is a variable?",
+  "options": [
+   "A named place to store a value",
+   "A function",
+   "A type of loop",
+   "A website"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "Tech",
+  "stage": "Programming Basics",
+  "text": "Flutter apps are written in which language?",
+  "options": [
+   "Java",
+   "Swift",
+   "PHP",
+   "Dart"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Tech",
+  "stage": "Programming Basics",
+  "text": "What does a loop do?",
+  "options": [
+   "Deletes code",
+   "Stops code",
+   "Compiles code",
+   "Repeats code"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Tech",
+  "stage": "Programming Basics",
+  "text": "Which symbol starts a single-line comment in Java and Dart?",
+  "options": [
+   "//",
+   "<!-- -->",
+   "%%",
+   "##"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "Tech",
+  "stage": "Programming Basics",
+  "text": "What is 5 % 2 in most languages?",
+  "options": [
+   "0",
+   "1",
+   "2",
+   "2.5"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Tech",
+  "stage": "Programming Basics",
+  "text": "What is a bug?",
+  "options": [
+   "A new feature",
+   "A comment",
+   "An error in code",
+   "A virus"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Tech",
+  "stage": "Programming Basics",
+  "text": "Which language is used to build Laravel apps?",
+  "options": [
+   "Ruby",
+   "PHP",
+   "Go",
+   "Java"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Tech",
+  "stage": "Programming Basics",
+  "text": "Which data type holds true or false?",
+  "options": [
+   "Float",
+   "Integer",
+   "Boolean",
+   "String"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Tech",
+  "stage": "Programming Basics",
+  "text": "What is an if statement used for?",
+  "options": [
+   "Repeating code",
+   "Making decisions",
+   "Printing only",
+   "Storing data"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Tech",
+  "stage": "Programming Basics",
+  "text": "What does IDE stand for?",
+  "options": [
+   "Integrated Data Exchange",
+   "Internal Debug Engine",
+   "Interactive Design Editor",
+   "Integrated Development Environment"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Tech",
+  "stage": "Databases & SQL",
+  "text": "What does SQL stand for?",
+  "options": [
+   "Sequential Query Logic",
+   "Structured Query Language",
+   "Simple Query Language",
+   "Standard Quick Language"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Tech",
+  "stage": "Databases & SQL",
+  "text": "Which SQL command retrieves data?",
+  "options": [
+   "SELECT",
+   "DELETE",
+   "INSERT",
+   "UPDATE"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "Tech",
+  "stage": "Databases & SQL",
+  "text": "What is a primary key?",
+  "options": [
+   "A backup",
+   "A foreign table",
+   "A password",
+   "A unique identifier for each row"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Tech",
+  "stage": "Databases & SQL",
+  "text": "Which SQL command adds new rows?",
+  "options": [
+   "SELECT",
+   "ALTER",
+   "INSERT",
+   "DROP"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Tech",
+  "stage": "Databases & SQL",
+  "text": "A database table is made of:",
+  "options": [
+   "Folders",
+   "Pages",
+   "Nodes",
+   "Rows and columns"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Tech",
+  "stage": "Databases & SQL",
+  "text": "Which of these is a relational database?",
+  "options": [
+   "MySQL",
+   "Slack",
+   "Figma",
+   "Zoom"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "Tech",
+  "stage": "Databases & SQL",
+  "text": "What does a WHERE clause do?",
+  "options": [
+   "Joins tables",
+   "Filters rows",
+   "Sorts rows",
+   "Deletes tables"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Tech",
+  "stage": "Databases & SQL",
+  "text": "What does JOIN do in SQL?",
+  "options": [
+   "Creates a database",
+   "Backs up data",
+   "Combines rows from tables",
+   "Deletes duplicates"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Tech",
+  "stage": "Databases & SQL",
+  "text": "What does CRUD stand for?",
+  "options": [
+   "Create, Read, Update, Delete",
+   "Copy, Run, Undo, Deploy",
+   "Compile, Run, Use, Debug",
+   "Create, Replace, Upload, Download"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "Tech",
+  "stage": "Databases & SQL",
+  "text": "What does ORDER BY do?",
+  "options": [
+   "Groups results",
+   "Filters results",
+   "Counts results",
+   "Sorts results"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Tech",
+  "stage": "Networks & Security",
+  "text": "What does LAN stand for?",
+  "options": [
+   "Linked Area Network",
+   "Local Area Network",
+   "Large Access Node",
+   "Local Access Number"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Tech",
+  "stage": "Networks & Security",
+  "text": "What is a firewall?",
+  "options": [
+   "A type of cable",
+   "A browser",
+   "A router brand",
+   "A security barrier for network traffic"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Tech",
+  "stage": "Networks & Security",
+  "text": "What is phishing?",
+  "options": [
+   "A coding language",
+   "Tricking people into revealing information",
+   "A type of router",
+   "Fishing for data cables"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Tech",
+  "stage": "Networks & Security",
+  "text": "What does DNS do?",
+  "options": [
+   "Encrypts files",
+   "Stores email",
+   "Translates domain names to IP addresses",
+   "Powers routers"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Tech",
+  "stage": "Networks & Security",
+  "text": "Which is the strongest password?",
+  "options": [
+   "1234",
+   "password",
+   "Your name",
+   "A long random mix of characters"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Tech",
+  "stage": "Networks & Security",
+  "text": "What does VPN stand for?",
+  "options": [
+   "Verified Private Number",
+   "Very Protected Node",
+   "Virtual Packet Network",
+   "Virtual Private Network"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Tech",
+  "stage": "Networks & Security",
+  "text": "What is 2FA?",
+  "options": [
+   "A second step to verify your identity",
+   "A password manager",
+   "A type of virus",
+   "A faster Wi-Fi"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "Tech",
+  "stage": "Networks & Security",
+  "text": "What is malware?",
+  "options": [
+   "A hardware part",
+   "Malicious software",
+   "A cloud service",
+   "A browser tab"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Tech",
+  "stage": "Networks & Security",
+  "text": "Which device forwards data between networks?",
+  "options": [
+   "Keyboard",
+   "Monitor",
+   "Printer",
+   "Router"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Tech",
+  "stage": "Networks & Security",
+  "text": "What does encryption do?",
+  "options": [
+   "Scrambles data so only authorized parties can read it",
+   "Compresses video",
+   "Speeds up internet",
+   "Deletes data"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "Tech",
+  "stage": "OS & Mobile",
+  "text": "Which of these is an operating system?",
+  "options": [
+   "Photoshop",
+   "Linux",
+   "Python",
+   "Chrome"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Tech",
+  "stage": "OS & Mobile",
+  "text": "Which operating system does Apple make for iPhones?",
+  "options": [
+   "Symbian",
+   "Android",
+   "Windows Phone",
+   "iOS"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Tech",
+  "stage": "OS & Mobile",
+  "text": "What is Android based on?",
+  "options": [
+   "The Linux kernel",
+   "macOS",
+   "Windows NT",
+   "BSD Unix"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "Tech",
+  "stage": "OS & Mobile",
+  "text": "What does APK stand for?",
+  "options": [
+   "Application Package Kernel",
+   "Android Package Kit",
+   "Android Phone Kit",
+   "Android Program Key"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Tech",
+  "stage": "OS & Mobile",
+  "text": "What is the Google Play Store?",
+  "options": [
+   "A browser",
+   "A cloud drive",
+   "Android's app marketplace",
+   "A game console"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Tech",
+  "stage": "OS & Mobile",
+  "text": "What is multitasking?",
+  "options": [
+   "Typing fast",
+   "Restarting",
+   "Running several programs at once",
+   "Using two screens"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Tech",
+  "stage": "OS & Mobile",
+  "text": "Which company developed Windows?",
+  "options": [
+   "Microsoft",
+   "IBM",
+   "Google",
+   "Apple"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "Tech",
+  "stage": "OS & Mobile",
+  "text": "What does rooting an Android phone mean?",
+  "options": [
+   "Changing a file type",
+   "Changing a ringtone",
+   "Changing a web address",
+   "Gaining admin-level access to the system"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Tech",
+  "stage": "OS & Mobile",
+  "text": "What is the kernel of an operating system?",
+  "options": [
+   "A game",
+   "The core that manages hardware and processes",
+   "The desktop",
+   "The browser"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Tech",
+  "stage": "OS & Mobile",
+  "text": "Which command-line shell is common on Linux?",
+  "options": [
+   "Safari",
+   "Excel",
+   "Bash",
+   "Paint"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Tech",
+  "stage": "Software Engineering",
+  "text": "What is Git?",
+  "options": [
+   "A version control system",
+   "A database",
+   "A programming language",
+   "A browser"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "Tech",
+  "stage": "Software Engineering",
+  "text": "What does a commit do in Git?",
+  "options": [
+   "Downloads a repo",
+   "Starts a server",
+   "Saves a snapshot of changes",
+   "Deletes a branch"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Tech",
+  "stage": "Software Engineering",
+  "text": "What does OOP stand for?",
+  "options": [
+   "Ordered Output Process",
+   "Open Online Platform",
+   "Object Operation Protocol",
+   "Object-Oriented Programming"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Tech",
+  "stage": "Software Engineering",
+  "text": "Which of these is an OOP concept?",
+  "options": [
+   "Router",
+   "Inheritance",
+   "Bandwidth",
+   "Pixel"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Tech",
+  "stage": "Software Engineering",
+  "text": "A release that fixes bugs is often called a:",
+  "options": [
+   "Merge",
+   "Patch",
+   "Rebase",
+   "Fork"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Tech",
+  "stage": "Software Engineering",
+  "text": "What does API stand for?",
+  "options": [
+   "Application Process Integration",
+   "Application Programming Interface",
+   "Applied Program Index",
+   "Automated Process Input"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Tech",
+  "stage": "Software Engineering",
+  "text": "In Agile development, a short work cycle is called a:",
+  "options": [
+   "Marathon",
+   "Sprint",
+   "Cascade",
+   "Bundle"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Tech",
+  "stage": "Software Engineering",
+  "text": "What does refactoring mean?",
+  "options": [
+   "Improving code structure without changing behavior",
+   "Deleting a project",
+   "Compiling code",
+   "Adding new features"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "Tech",
+  "stage": "Software Engineering",
+  "text": "What is unit testing?",
+  "options": [
+   "Testing the internet",
+   "Testing UI colors",
+   "Testing hardware",
+   "Testing small parts of code in isolation"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Tech",
+  "stage": "Software Engineering",
+  "text": "What does MVC stand for?",
+  "options": [
+   "Main View Code",
+   "Memory Video Card",
+   "Model–View–Controller",
+   "Module Version Control"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Tech",
+  "stage": "Algorithms & Data Structures",
+  "text": "What is the time complexity of binary search?",
+  "options": [
+   "O(n)",
+   "O(1)",
+   "O(n²)",
+   "O(log n)"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Tech",
+  "stage": "Algorithms & Data Structures",
+  "text": "Which data structure works first in, first out?",
+  "options": [
+   "Stack",
+   "Tree",
+   "Queue",
+   "Graph"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Tech",
+  "stage": "Algorithms & Data Structures",
+  "text": "Which data structure works last in, first out?",
+  "options": [
+   "Stack",
+   "Array",
+   "Heap",
+   "Queue"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "Tech",
+  "stage": "Algorithms & Data Structures",
+  "text": "What is Big-O notation used for?",
+  "options": [
+   "Naming functions",
+   "Describing algorithm efficiency",
+   "Counting bugs",
+   "Drawing diagrams"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Tech",
+  "stage": "Algorithms & Data Structures",
+  "text": "Which sorting algorithm repeatedly swaps adjacent elements?",
+  "options": [
+   "Quick sort",
+   "Merge sort",
+   "Heap sort",
+   "Bubble sort"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Tech",
+  "stage": "Algorithms & Data Structures",
+  "text": "What is a hash table used for?",
+  "options": [
+   "Printing",
+   "Networking",
+   "Fast key-value lookup",
+   "Image storage"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Tech",
+  "stage": "Algorithms & Data Structures",
+  "text": "What is recursion?",
+  "options": [
+   "A database query",
+   "A type of variable",
+   "A loop that never ends",
+   "A function calling itself"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Tech",
+  "stage": "Algorithms & Data Structures",
+  "text": "What is the average time complexity of quicksort?",
+  "options": [
+   "O(n log n)",
+   "O(log n)",
+   "O(n)",
+   "O(n²)"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "Tech",
+  "stage": "Algorithms & Data Structures",
+  "text": "A binary tree node has at most how many children?",
+  "options": [
+   "4",
+   "3",
+   "2",
+   "1"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Tech",
+  "stage": "Algorithms & Data Structures",
+  "text": "What is a linked list?",
+  "options": [
+   "A sorted table",
+   "A hash map",
+   "A fixed array",
+   "Nodes connected by pointers"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Tech",
+  "stage": "AI & Advanced Tech",
+  "text": "What does AI stand for?",
+  "options": [
+   "Applied Integration",
+   "Artificial Intelligence",
+   "Automated Internet",
+   "Advanced Interface"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Tech",
+  "stage": "AI & Advanced Tech",
+  "text": "What is machine learning?",
+  "options": [
+   "Systems that learn patterns from data",
+   "Robots that walk",
+   "A type of hardware",
+   "Machines that repair themselves"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "Tech",
+  "stage": "AI & Advanced Tech",
+  "text": "What does GPT stand for?",
+  "options": [
+   "Global Prediction Tree",
+   "Generative Pre-trained Transformer",
+   "General Purpose Technology",
+   "Graphical Processing Tool"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Tech",
+  "stage": "AI & Advanced Tech",
+  "text": "Who proposed the Turing test?",
+  "options": [
+   "Claude Shannon",
+   "John McCarthy",
+   "Elon Musk",
+   "Alan Turing"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Tech",
+  "stage": "AI & Advanced Tech",
+  "text": "What is blockchain?",
+  "options": [
+   "A distributed ledger of linked blocks",
+   "A type of cable",
+   "A video codec",
+   "A programming language"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "Tech",
+  "stage": "AI & Advanced Tech",
+  "text": "What does IoT stand for?",
+  "options": [
+   "Internet of Things",
+   "Integrated Online Terminal",
+   "Internet of Text",
+   "Input of Tools"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "Tech",
+  "stage": "AI & Advanced Tech",
+  "text": "What is cloud computing?",
+  "options": [
+   "Wireless charging",
+   "Weather data",
+   "Using remote servers over the internet",
+   "Local storage only"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Tech",
+  "stage": "AI & Advanced Tech",
+  "text": "What is overfitting in machine learning?",
+  "options": [
+   "A model fits training data too closely",
+   "Data is missing",
+   "Training is too fast",
+   "A model is too small"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "Tech",
+  "stage": "AI & Advanced Tech",
+  "text": "What does a neural network loosely imitate?",
+  "options": [
+   "DNA",
+   "Blood flow",
+   "Muscle cells",
+   "Brain neurons"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Tech",
+  "stage": "AI & Advanced Tech",
+  "text": "What is a quantum bit called?",
+  "options": [
+   "Byte",
+   "Pixel",
+   "Qubit",
+   "Nibble"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "History",
+  "stage": "Ancient Egypt & Mesopotamia",
+  "text": "Which river was central to ancient Egyptian civilization?",
+  "options": [
+   "Tigris",
+   "Yellow River",
+   "Nile",
+   "Indus"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "History",
+  "stage": "Ancient Egypt & Mesopotamia",
+  "text": "The pyramids of Giza were built as tombs for:",
+  "options": [
+   "Pharaohs",
+   "Babylonian kings",
+   "Emperors",
+   "Sultans"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "History",
+  "stage": "Ancient Egypt & Mesopotamia",
+  "text": "Which writing system did ancient Mesopotamia use?",
+  "options": [
+   "Hieroglyphics",
+   "Cuneiform",
+   "Sanskrit",
+   "Runes"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "History",
+  "stage": "Ancient Egypt & Mesopotamia",
+  "text": "Whose golden burial mask was found in 1922?",
+  "options": [
+   "Tutankhamun",
+   "Ramses II",
+   "Akhenaten",
+   "Khufu"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "History",
+  "stage": "Ancient Egypt & Mesopotamia",
+  "text": "Mesopotamia means the land between:",
+  "options": [
+   "Two deserts",
+   "Two rivers",
+   "Two seas",
+   "Two mountains"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "History",
+  "stage": "Ancient Egypt & Mesopotamia",
+  "text": "Which ancient code of laws was set by a Babylonian king?",
+  "options": [
+   "Twelve Tables",
+   "Magna Carta",
+   "Justinian Code",
+   "Code of Hammurabi"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "History",
+  "stage": "Ancient Egypt & Mesopotamia",
+  "text": "The Rosetta Stone helped decipher:",
+  "options": [
+   "Linear B",
+   "Maya glyphs",
+   "Cuneiform",
+   "Egyptian hieroglyphs"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "History",
+  "stage": "Ancient Egypt & Mesopotamia",
+  "text": "What did ancient Egyptians write on?",
+  "options": [
+   "Papyrus",
+   "Paper",
+   "Parchment",
+   "Bark"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "History",
+  "stage": "Ancient Egypt & Mesopotamia",
+  "text": "Which Egyptian queen allied with Julius Caesar and Mark Antony?",
+  "options": [
+   "Hatshepsut",
+   "Nefertiti",
+   "Cleopatra VII",
+   "Tiye"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "History",
+  "stage": "Ancient Egypt & Mesopotamia",
+  "text": "Which early civilization arose in southern Mesopotamia?",
+  "options": [
+   "Carthage",
+   "Minoa",
+   "Sumer",
+   "Persia"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "History",
+  "stage": "Greece & Rome",
+  "text": "Which city-state was the birthplace of democracy?",
+  "options": [
+   "Thebes",
+   "Athens",
+   "Corinth",
+   "Sparta"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "History",
+  "stage": "Greece & Rome",
+  "text": "Who was the first emperor of Rome?",
+  "options": [
+   "Augustus",
+   "Constantine",
+   "Julius Caesar",
+   "Nero"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "History",
+  "stage": "Greece & Rome",
+  "text": "The ancient Olympic Games honored which god?",
+  "options": [
+   "Apollo",
+   "Zeus",
+   "Ares",
+   "Poseidon"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "History",
+  "stage": "Greece & Rome",
+  "text": "Which Carthaginian general crossed the Alps with elephants?",
+  "options": [
+   "Pericles",
+   "Hannibal",
+   "Leonidas",
+   "Scipio"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "History",
+  "stage": "Greece & Rome",
+  "text": "Who was Alexander the Great's tutor?",
+  "options": [
+   "Socrates",
+   "Aristotle",
+   "Homer",
+   "Plato"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "History",
+  "stage": "Greece & Rome",
+  "text": "Which wars were fought between Rome and Carthage?",
+  "options": [
+   "The Gallic Wars",
+   "The Trojan War",
+   "The Peloponnesian War",
+   "The Punic Wars"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "History",
+  "stage": "Greece & Rome",
+  "text": "In which year BCE was Julius Caesar assassinated?",
+  "options": [
+   "27 BCE",
+   "44 BCE",
+   "1 BCE",
+   "100 BCE"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "History",
+  "stage": "Greece & Rome",
+  "text": "Which Roman amphitheater hosted gladiator games?",
+  "options": [
+   "The Pantheon",
+   "The Forum",
+   "The Parthenon",
+   "The Colosseum"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "History",
+  "stage": "Greece & Rome",
+  "text": "Which philosopher was Plato's teacher?",
+  "options": [
+   "Pythagoras",
+   "Heraclitus",
+   "Socrates",
+   "Aristotle"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "History",
+  "stage": "Greece & Rome",
+  "text": "Which emperor is linked to the Edict of Milan in 313 CE?",
+  "options": [
+   "Constantine",
+   "Nero",
+   "Hadrian",
+   "Diocletian"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "History",
+  "stage": "Ancient Asia & Americas",
+  "text": "Which Qin emperor joined earlier walls into one Great Wall?",
+  "options": [
+   "Sun Yat-sen",
+   "Wu Zetian",
+   "Qin Shi Huang",
+   "Kublai Khan"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "History",
+  "stage": "Ancient Asia & Americas",
+  "text": "The Terracotta Army guards the tomb of:",
+  "options": [
+   "Confucius",
+   "Qin Shi Huang",
+   "Kublai Khan",
+   "Sun Tzu"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "History",
+  "stage": "Ancient Asia & Americas",
+  "text": "Which civilization built Machu Picchu?",
+  "options": [
+   "Olmec",
+   "Maya",
+   "Aztec",
+   "Inca"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "History",
+  "stage": "Ancient Asia & Americas",
+  "text": "Which civilization built Tenochtitlan?",
+  "options": [
+   "Aztec",
+   "Inca",
+   "Toltec",
+   "Maya"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "History",
+  "stage": "Ancient Asia & Americas",
+  "text": "Who founded the Maurya Empire in India?",
+  "options": [
+   "Chandragupta Maurya",
+   "Harsha",
+   "Ashoka",
+   "Akbar"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "History",
+  "stage": "Ancient Asia & Americas",
+  "text": "Which Indian emperor embraced Buddhism after the Kalinga war?",
+  "options": [
+   "Akbar",
+   "Ashoka",
+   "Shah Jahan",
+   "Chandragupta"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "History",
+  "stage": "Ancient Asia & Americas",
+  "text": "The Maya are known for:",
+  "options": [
+   "Discovering Australia",
+   "Inventing the printing press",
+   "A sophisticated calendar and writing system",
+   "Building the Great Wall"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "History",
+  "stage": "Ancient Asia & Americas",
+  "text": "Which trade route linked China with the Mediterranean?",
+  "options": [
+   "The Amber Road",
+   "The Silk Road",
+   "The Royal Road",
+   "The Spice Route"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "History",
+  "stage": "Ancient Asia & Americas",
+  "text": "Whose teachings form the basis of Confucianism?",
+  "options": [
+   "Sun Tzu",
+   "Laozi",
+   "Confucius",
+   "Mencius"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "History",
+  "stage": "Ancient Asia & Americas",
+  "text": "Who founded the Persian Achaemenid Empire?",
+  "options": [
+   "Darius I",
+   "Alexander",
+   "Cyrus the Great",
+   "Xerxes"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "History",
+  "stage": "Medieval World",
+  "text": "In what year did the Western Roman Empire fall?",
+  "options": [
+   "1066 CE",
+   "376 CE",
+   "800 CE",
+   "476 CE"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "History",
+  "stage": "Medieval World",
+  "text": "The Magna Carta was sealed in which year?",
+  "options": [
+   "1066",
+   "1415",
+   "1492",
+   "1215"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "History",
+  "stage": "Medieval World",
+  "text": "Which pandemic killed millions in 14th-century Europe?",
+  "options": [
+   "Smallpox",
+   "Spanish flu",
+   "The Black Death",
+   "Cholera"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "History",
+  "stage": "Medieval World",
+  "text": "Who was crowned Emperor of the Romans in 800 CE?",
+  "options": [
+   "Otto I",
+   "Clovis",
+   "Charlemagne",
+   "William the Conqueror"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "History",
+  "stage": "Medieval World",
+  "text": "Which 1066 battle led to Norman rule in England?",
+  "options": [
+   "Battle of Bosworth",
+   "Battle of Crecy",
+   "Battle of Hastings",
+   "Battle of Agincourt"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "History",
+  "stage": "Medieval World",
+  "text": "Mansa Musa ruled which empire?",
+  "options": [
+   "Aksum",
+   "Mali Empire",
+   "Ghana Empire",
+   "Songhai Empire"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "History",
+  "stage": "Medieval World",
+  "text": "Who founded the Mongol Empire?",
+  "options": [
+   "Timur",
+   "Attila",
+   "Kublai Khan",
+   "Genghis Khan"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "History",
+  "stage": "Medieval World",
+  "text": "The Crusades were mainly fought over control of:",
+  "options": [
+   "Jerusalem and the Holy Land",
+   "The Silk Road",
+   "The Nile",
+   "The Alps"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "History",
+  "stage": "Medieval World",
+  "text": "Which city was the capital of the Byzantine Empire?",
+  "options": [
+   "Athens",
+   "Rome",
+   "Alexandria",
+   "Constantinople"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "History",
+  "stage": "Medieval World",
+  "text": "In which year did the Ottomans capture Constantinople?",
+  "options": [
+   "1492",
+   "1517",
+   "1453",
+   "1204"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "History",
+  "stage": "Exploration & Renaissance",
+  "text": "Who sailed to the Caribbean in 1492 for Spain?",
+  "options": [
+   "Vasco da Gama",
+   "Marco Polo",
+   "Christopher Columbus",
+   "James Cook"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "History",
+  "stage": "Exploration & Renaissance",
+  "text": "Who first sailed from Europe around Africa to India in 1498?",
+  "options": [
+   "Columbus",
+   "Vasco da Gama",
+   "Cabral",
+   "Magellan"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "History",
+  "stage": "Exploration & Renaissance",
+  "text": "The Renaissance began in which country?",
+  "options": [
+   "England",
+   "Germany",
+   "Italy",
+   "France"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "History",
+  "stage": "Exploration & Renaissance",
+  "text": "Who painted the Mona Lisa?",
+  "options": [
+   "Leonardo da Vinci",
+   "Michelangelo",
+   "Raphael",
+   "Botticelli"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "History",
+  "stage": "Exploration & Renaissance",
+  "text": "Who introduced the movable-type printing press to Europe?",
+  "options": [
+   "Johannes Gutenberg",
+   "Galileo",
+   "Martin Luther",
+   "Leonardo da Vinci"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "History",
+  "stage": "Exploration & Renaissance",
+  "text": "Martin Luther's 95 Theses started which movement?",
+  "options": [
+   "The Renaissance",
+   "The Crusades",
+   "The Enlightenment",
+   "The Protestant Reformation"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "History",
+  "stage": "Exploration & Renaissance",
+  "text": "Whose expedition first sailed around the world?",
+  "options": [
+   "Ferdinand Magellan's",
+   "Vasco da Gama's",
+   "Francis Drake's",
+   "James Cook's"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "History",
+  "stage": "Exploration & Renaissance",
+  "text": "Who painted the ceiling of the Sistine Chapel?",
+  "options": [
+   "Donatello",
+   "Titian",
+   "Raphael",
+   "Michelangelo"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "History",
+  "stage": "Exploration & Renaissance",
+  "text": "Which astronomer proposed a Sun-centered model in 1543?",
+  "options": [
+   "Galileo",
+   "Nicolaus Copernicus",
+   "Kepler",
+   "Ptolemy"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "History",
+  "stage": "Exploration & Renaissance",
+  "text": "Which 1494 treaty divided new lands between Spain and Portugal?",
+  "options": [
+   "Treaty of Versailles",
+   "Treaty of Paris",
+   "Treaty of Utrecht",
+   "Treaty of Tordesillas"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "History",
+  "stage": "Revolutions",
+  "text": "The French Revolution began in which year?",
+  "options": [
+   "1789",
+   "1776",
+   "1804",
+   "1815"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "History",
+  "stage": "Revolutions",
+  "text": "The US Declaration of Independence was adopted in:",
+  "options": [
+   "1776",
+   "1812",
+   "1789",
+   "1865"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "History",
+  "stage": "Revolutions",
+  "text": "Who was crowned Emperor of the French in 1804?",
+  "options": [
+   "Robespierre",
+   "Louis XVI",
+   "Napoleon Bonaparte",
+   "Charles de Gaulle"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "History",
+  "stage": "Revolutions",
+  "text": "The Industrial Revolution began in:",
+  "options": [
+   "Great Britain",
+   "United States",
+   "France",
+   "Germany"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "History",
+  "stage": "Revolutions",
+  "text": "James Watt is famous for improving the:",
+  "options": [
+   "Cotton gin",
+   "Telegraph",
+   "Telephone",
+   "Steam engine"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "History",
+  "stage": "Revolutions",
+  "text": "The storming of which prison marked the start of the French Revolution?",
+  "options": [
+   "The Bastille",
+   "Newgate",
+   "Alcatraz",
+   "Chateau d'If"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "History",
+  "stage": "Revolutions",
+  "text": "Who was the main author of the US Declaration of Independence?",
+  "options": [
+   "Benjamin Franklin",
+   "John Adams",
+   "Thomas Jefferson",
+   "George Washington"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "History",
+  "stage": "Revolutions",
+  "text": "The Haitian Revolution created a state led by:",
+  "options": [
+   "Napoleon",
+   "Formerly enslaved people",
+   "British traders",
+   "Spanish nobles"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "History",
+  "stage": "Revolutions",
+  "text": "Napoleon was finally defeated at which 1815 battle?",
+  "options": [
+   "Leipzig",
+   "Trafalgar",
+   "Austerlitz",
+   "Waterloo"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "History",
+  "stage": "Revolutions",
+  "text": "The war fought in the United States from 1861 to 1865 was the:",
+  "options": [
+   "War of 1812",
+   "Revolutionary War",
+   "American Civil War",
+   "Mexican–American War"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "History",
+  "stage": "African History",
+  "text": "In which year did Kenya gain independence?",
+  "options": [
+   "1960",
+   "1965",
+   "1970",
+   "1963"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "History",
+  "stage": "African History",
+  "text": "Who was Kenya's first President?",
+  "options": [
+   "Mwai Kibaki",
+   "Daniel arap Moi",
+   "Jomo Kenyatta",
+   "Tom Mboya"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "History",
+  "stage": "African History",
+  "text": "Which Kenyan uprising of 1952–1960 opposed British colonial rule?",
+  "options": [
+   "Herero rising",
+   "Zulu war",
+   "Mau Mau uprising",
+   "Maji Maji rebellion"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "History",
+  "stage": "African History",
+  "text": "Which sub-Saharan country gained independence first, in 1957?",
+  "options": [
+   "Nigeria",
+   "Senegal",
+   "Ghana",
+   "Kenya"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "History",
+  "stage": "African History",
+  "text": "Who led Ghana to independence?",
+  "options": [
+   "Jomo Kenyatta",
+   "Julius Nyerere",
+   "Patrice Lumumba",
+   "Kwame Nkrumah"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "History",
+  "stage": "African History",
+  "text": "The Berlin Conference of 1884–85 is associated with:",
+  "options": [
+   "The Cold War",
+   "The end of WWI",
+   "The partition of Africa",
+   "The abolition of slavery"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "History",
+  "stage": "African History",
+  "text": "Who became South Africa's first Black president in 1994?",
+  "options": [
+   "Desmond Tutu",
+   "Oliver Tambo",
+   "Nelson Mandela",
+   "Thabo Mbeki"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "History",
+  "stage": "African History",
+  "text": "Great Zimbabwe was the center of a kingdom in which region?",
+  "options": [
+   "The East African coast",
+   "West Africa",
+   "Southern Africa",
+   "North Africa"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "History",
+  "stage": "African History",
+  "text": "Which was the largest empire of medieval West Africa along the Niger?",
+  "options": [
+   "Zulu Kingdom",
+   "Kush",
+   "Buganda",
+   "Songhai Empire"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "History",
+  "stage": "African History",
+  "text": "Which Tanzanian leader promoted Ujamaa?",
+  "options": [
+   "Julius Nyerere",
+   "Kenneth Kaunda",
+   "Samora Machel",
+   "Kwame Nkrumah"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "History",
+  "stage": "World Wars",
+  "text": "Which event triggered World War I in 1914?",
+  "options": [
+   "Invasion of Poland",
+   "Assassination of Archduke Franz Ferdinand",
+   "Russian Revolution",
+   "Sinking of the Lusitania"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "History",
+  "stage": "World Wars",
+  "text": "World War II in Europe began in 1939 with the invasion of:",
+  "options": [
+   "Czechoslovakia",
+   "Austria",
+   "Poland",
+   "France"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "History",
+  "stage": "World Wars",
+  "text": "In which year did World War II end?",
+  "options": [
+   "1945",
+   "1943",
+   "1950",
+   "1939"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "History",
+  "stage": "World Wars",
+  "text": "Which country dropped atomic bombs on Japan in 1945?",
+  "options": [
+   "Soviet Union",
+   "Britain",
+   "Germany",
+   "United States"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "History",
+  "stage": "World Wars",
+  "text": "Which 1919 treaty formally ended WWI with Germany?",
+  "options": [
+   "Treaty of Westphalia",
+   "Treaty of Tordesillas",
+   "Treaty of Versailles",
+   "Treaty of Paris"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "History",
+  "stage": "World Wars",
+  "text": "Which 1942–43 battle was a major turning point on the Eastern Front?",
+  "options": [
+   "El Alamein",
+   "Dunkirk",
+   "Stalingrad",
+   "Midway"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "History",
+  "stage": "World Wars",
+  "text": "D-Day on 6 June 1944 was the Allied landing in:",
+  "options": [
+   "Normandy",
+   "Sicily",
+   "Dunkirk",
+   "Calais"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "History",
+  "stage": "World Wars",
+  "text": "Germany, Italy and Japan were known in WWII as the:",
+  "options": [
+   "Triple Entente",
+   "Axis powers",
+   "Allied powers",
+   "Warsaw Pact"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "History",
+  "stage": "World Wars",
+  "text": "Which country was a member of the Triple Entente in WWI?",
+  "options": [
+   "France",
+   "Germany",
+   "Austria-Hungary",
+   "Ottoman Empire"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "History",
+  "stage": "World Wars",
+  "text": "In which year did World War I end?",
+  "options": [
+   "1918",
+   "1914",
+   "1916",
+   "1920"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "History",
+  "stage": "Cold War & Freedom",
+  "text": "The Cold War was mainly a rivalry between:",
+  "options": [
+   "France and Russia",
+   "UK and Germany",
+   "USA and USSR",
+   "USA and China"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "History",
+  "stage": "Cold War & Freedom",
+  "text": "The Berlin Wall fell in which year?",
+  "options": [
+   "1975",
+   "1989",
+   "1961",
+   "1991"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "History",
+  "stage": "Cold War & Freedom",
+  "text": "Which 1962 crisis brought the US and USSR close to nuclear war?",
+  "options": [
+   "Cuban Missile Crisis",
+   "Suez Crisis",
+   "Berlin Airlift",
+   "Korean War"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "History",
+  "stage": "Cold War & Freedom",
+  "text": "The Soviet Union dissolved in which year?",
+  "options": [
+   "1991",
+   "1985",
+   "2000",
+   "1989"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "History",
+  "stage": "Cold War & Freedom",
+  "text": "Which leader introduced glasnost and perestroika?",
+  "options": [
+   "Boris Yeltsin",
+   "Joseph Stalin",
+   "Nikita Khrushchev",
+   "Mikhail Gorbachev"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "History",
+  "stage": "Cold War & Freedom",
+  "text": "Which country was divided at the 38th parallel after WWII?",
+  "options": [
+   "Korea",
+   "China",
+   "Vietnam",
+   "Germany"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "History",
+  "stage": "Cold War & Freedom",
+  "text": "Who led India's non-violent independence movement?",
+  "options": [
+   "Subhas Chandra Bose",
+   "B.R. Ambedkar",
+   "Jawaharlal Nehru",
+   "Mahatma Gandhi"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "History",
+  "stage": "Cold War & Freedom",
+  "text": "India gained independence in which year?",
+  "options": [
+   "1950",
+   "1962",
+   "1942",
+   "1947"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "History",
+  "stage": "Cold War & Freedom",
+  "text": "Apartheid in South Africa officially ended in the:",
+  "options": [
+   "2000s",
+   "1960s",
+   "1970s",
+   "Early 1990s"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "History",
+  "stage": "Cold War & Freedom",
+  "text": "Which was the Soviet-led military alliance in Eastern Europe?",
+  "options": [
+   "SEATO",
+   "NATO",
+   "Comintern",
+   "Warsaw Pact"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "History",
+  "stage": "Advanced History",
+  "text": "The Peace of Westphalia in 1648 is linked to the rise of:",
+  "options": [
+   "The League of Nations",
+   "Feudalism",
+   "The modern state system",
+   "The Roman Empire"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "History",
+  "stage": "Advanced History",
+  "text": "Which empire was ruled by Suleiman the Magnificent?",
+  "options": [
+   "Safavid Empire",
+   "Mughal Empire",
+   "Byzantine Empire",
+   "Ottoman Empire"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "History",
+  "stage": "Advanced History",
+  "text": "The Meiji Restoration of 1868 took place in:",
+  "options": [
+   "Korea",
+   "Japan",
+   "China",
+   "Thailand"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "History",
+  "stage": "Advanced History",
+  "text": "The 19th-century Opium Wars were fought mainly between Britain and:",
+  "options": [
+   "Japan",
+   "Persia",
+   "China",
+   "India"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "History",
+  "stage": "Advanced History",
+  "text": "Who unified Germany in 1871 as its Chancellor?",
+  "options": [
+   "Konrad Adenauer",
+   "Kaiser Wilhelm II",
+   "Otto von Bismarck",
+   "Adolf Hitler"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "History",
+  "stage": "Advanced History",
+  "text": "The Suez Crisis took place in which year?",
+  "options": [
+   "1973",
+   "1956",
+   "1948",
+   "1967"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "History",
+  "stage": "Advanced History",
+  "text": "The Congress of Vienna in 1814–15 aimed to:",
+  "options": [
+   "Restore a balance of power after Napoleon",
+   "Start World War I",
+   "Create the UN",
+   "End slavery"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "History",
+  "stage": "Advanced History",
+  "text": "Which empire collapsed after WWI, leading to modern Turkey?",
+  "options": [
+   "Ottoman Empire",
+   "German Empire",
+   "Russian Empire",
+   "Austro-Hungarian Empire"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "History",
+  "stage": "Advanced History",
+  "text": "Who founded the Republic of Turkey in 1923?",
+  "options": [
+   "Mustafa Kemal Ataturk",
+   "Enver Pasha",
+   "Recep Erdogan",
+   "Suleiman"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "History",
+  "stage": "Advanced History",
+  "text": "The Rwandan genocide took place in which year?",
+  "options": [
+   "1984",
+   "2004",
+   "1978",
+   "1994"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Psychology",
+  "stage": "Intro to Psychology",
+  "text": "Psychology is the scientific study of:",
+  "options": [
+   "Rocks",
+   "Plants",
+   "Mind and behavior",
+   "Weather"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Psychology",
+  "stage": "Intro to Psychology",
+  "text": "Who is known as the father of psychoanalysis?",
+  "options": [
+   "William James",
+   "Sigmund Freud",
+   "Carl Jung",
+   "B.F. Skinner"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Psychology",
+  "stage": "Intro to Psychology",
+  "text": "What does IQ stand for?",
+  "options": [
+   "Intellect Quality",
+   "Intelligence Query",
+   "Intelligence Quotient",
+   "Inner Question"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Psychology",
+  "stage": "Intro to Psychology",
+  "text": "The word psyche originally meant:",
+  "options": [
+   "Reflex",
+   "Soul",
+   "Habit",
+   "Society"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Psychology",
+  "stage": "Intro to Psychology",
+  "text": "Which brain region is key for forming new memories?",
+  "options": [
+   "Hippocampus",
+   "Cerebellum",
+   "Occipital lobe",
+   "Brainstem"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "Psychology",
+  "stage": "Intro to Psychology",
+  "text": "Who founded the first psychology laboratory in 1879?",
+  "options": [
+   "Wilhelm Wundt",
+   "Ivan Pavlov",
+   "Sigmund Freud",
+   "William James"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "Psychology",
+  "stage": "Intro to Psychology",
+  "text": "Which approach focuses on observable behavior?",
+  "options": [
+   "Psychoanalysis",
+   "Behaviorism",
+   "Gestalt psychology",
+   "Humanism"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Psychology",
+  "stage": "Intro to Psychology",
+  "text": "Psychiatrists differ from psychologists because they:",
+  "options": [
+   "Only do research",
+   "Are medical doctors",
+   "Study only animals",
+   "Cannot treat people"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Psychology",
+  "stage": "Intro to Psychology",
+  "text": "Mental processes like thinking and remembering are called:",
+  "options": [
+   "Reflex",
+   "Instinct",
+   "Cognition",
+   "Habit"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Psychology",
+  "stage": "Intro to Psychology",
+  "text": "Mental health refers to:",
+  "options": [
+   "Intelligence only",
+   "Physical fitness only",
+   "Only brain size",
+   "Emotional, psychological and social well-being"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Psychology",
+  "stage": "Famous Psychologists",
+  "text": "Who studied classical conditioning with dogs?",
+  "options": [
+   "Ivan Pavlov",
+   "John Watson",
+   "Jean Piaget",
+   "Albert Bandura"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "Psychology",
+  "stage": "Famous Psychologists",
+  "text": "Who proposed the hierarchy of needs?",
+  "options": [
+   "Carl Rogers",
+   "Sigmund Freud",
+   "Erik Erikson",
+   "Abraham Maslow"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Psychology",
+  "stage": "Famous Psychologists",
+  "text": "Who developed a famous theory of cognitive development in children?",
+  "options": [
+   "Lev Vygotsky",
+   "Erik Erikson",
+   "Jean Piaget",
+   "B.F. Skinner"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Psychology",
+  "stage": "Famous Psychologists",
+  "text": "Who is best known for operant conditioning?",
+  "options": [
+   "B.F. Skinner",
+   "Sigmund Freud",
+   "Ivan Pavlov",
+   "Albert Bandura"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "Psychology",
+  "stage": "Famous Psychologists",
+  "text": "Who ran the Little Albert experiment?",
+  "options": [
+   "Philip Zimbardo",
+   "Stanley Milgram",
+   "Jean Piaget",
+   "John B. Watson"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Psychology",
+  "stage": "Famous Psychologists",
+  "text": "Who founded analytical psychology and the collective unconscious?",
+  "options": [
+   "Karen Horney",
+   "Carl Jung",
+   "Sigmund Freud",
+   "Alfred Adler"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Psychology",
+  "stage": "Famous Psychologists",
+  "text": "Who is known for the Bobo doll experiment?",
+  "options": [
+   "Stanley Milgram",
+   "Harry Harlow",
+   "Solomon Asch",
+   "Albert Bandura"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Psychology",
+  "stage": "Famous Psychologists",
+  "text": "Who proposed eight stages of psychosocial development?",
+  "options": [
+   "B.F. Skinner",
+   "Erik Erikson",
+   "Jean Piaget",
+   "Abraham Maslow"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Psychology",
+  "stage": "Famous Psychologists",
+  "text": "Who is known for person-centered therapy?",
+  "options": [
+   "Sigmund Freud",
+   "Carl Rogers",
+   "Ivan Pavlov",
+   "B.F. Skinner"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Psychology",
+  "stage": "Famous Psychologists",
+  "text": "Who wrote Principles of Psychology in 1890?",
+  "options": [
+   "William James",
+   "Wilhelm Wundt",
+   "Hermann Ebbinghaus",
+   "G. Stanley Hall"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "Psychology",
+  "stage": "Learning & Conditioning",
+  "text": "In Pavlov's study, the bell became the:",
+  "options": [
+   "Unconditioned response",
+   "Reinforcer",
+   "Conditioned stimulus",
+   "Unconditioned stimulus"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Psychology",
+  "stage": "Learning & Conditioning",
+  "text": "Learning by watching others is called:",
+  "options": [
+   "Habituation",
+   "Insight learning",
+   "Observational learning",
+   "Sensitization"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Psychology",
+  "stage": "Learning & Conditioning",
+  "text": "A reward that makes a behavior more likely is called:",
+  "options": [
+   "Punishment",
+   "Extinction",
+   "Habituation",
+   "Reinforcement"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Psychology",
+  "stage": "Learning & Conditioning",
+  "text": "Removing something unpleasant to increase a behavior is:",
+  "options": [
+   "Positive punishment",
+   "Extinction",
+   "Negative reinforcement",
+   "Classical conditioning"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Psychology",
+  "stage": "Learning & Conditioning",
+  "text": "When a conditioned response fades without reinforcement, it is called:",
+  "options": [
+   "Extinction",
+   "Acquisition",
+   "Discrimination",
+   "Generalization"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "Psychology",
+  "stage": "Learning & Conditioning",
+  "text": "Getting used to a repeated stimulus is called:",
+  "options": [
+   "Conditioning",
+   "Habituation",
+   "Sensitization",
+   "Imprinting"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Psychology",
+  "stage": "Learning & Conditioning",
+  "text": "A Skinner box is used to study:",
+  "options": [
+   "Attention",
+   "Memory",
+   "Dreaming",
+   "Operant conditioning"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Psychology",
+  "stage": "Learning & Conditioning",
+  "text": "Shaping in operant conditioning means:",
+  "options": [
+   "Reinforcing successive approximations",
+   "Punishing mistakes",
+   "Ignoring behaviors",
+   "Repeating cues"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "Psychology",
+  "stage": "Learning & Conditioning",
+  "text": "Ratio schedules of reinforcement depend on:",
+  "options": [
+   "Age",
+   "Mood",
+   "Number of responses",
+   "Passage of time"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Psychology",
+  "stage": "Learning & Conditioning",
+  "text": "Which reinforcement schedule produces the most persistent behavior?",
+  "options": [
+   "Fixed interval",
+   "Fixed ratio",
+   "Continuous",
+   "Variable ratio"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Psychology",
+  "stage": "Memory",
+  "text": "Short-term memory holds about how many items, according to Miller?",
+  "options": [
+   "About 3",
+   "About 15",
+   "About 7",
+   "About 30"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Psychology",
+  "stage": "Memory",
+  "text": "Which memory type stores skills like riding a bike?",
+  "options": [
+   "Iconic memory",
+   "Semantic memory",
+   "Procedural memory",
+   "Episodic memory"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Psychology",
+  "stage": "Memory",
+  "text": "Remembering that Nairobi is Kenya's capital is:",
+  "options": [
+   "Episodic memory",
+   "Sensory memory",
+   "Procedural memory",
+   "Semantic memory"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Psychology",
+  "stage": "Memory",
+  "text": "Forgetting because of the passage of time is explained by:",
+  "options": [
+   "Confabulation",
+   "Decay theory",
+   "Attention",
+   "Repression only"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Psychology",
+  "stage": "Memory",
+  "text": "Who studied the forgetting curve?",
+  "options": [
+   "Wilhelm Wundt",
+   "Hermann Ebbinghaus",
+   "Elizabeth Loftus",
+   "Endel Tulving"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Psychology",
+  "stage": "Memory",
+  "text": "Remembering personal events from your life is:",
+  "options": [
+   "Implicit memory",
+   "Semantic memory",
+   "Episodic memory",
+   "Procedural memory"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Psychology",
+  "stage": "Memory",
+  "text": "Chunking helps memory by:",
+  "options": [
+   "Blocking distractions",
+   "Speeding up reading",
+   "Repeating mindlessly",
+   "Grouping information into meaningful units"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Psychology",
+  "stage": "Memory",
+  "text": "The serial position effect says we best remember the:",
+  "options": [
+   "Loudest items",
+   "Longest items",
+   "Middle items",
+   "First and last items"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Psychology",
+  "stage": "Memory",
+  "text": "Elizabeth Loftus is known for research on:",
+  "options": [
+   "Attachment",
+   "Operant conditioning",
+   "Eyewitness memory distortion",
+   "Dreaming"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Psychology",
+  "stage": "Memory",
+  "text": "Spreading study sessions over time usually works better than:",
+  "options": [
+   "Summarizing",
+   "Sleeping",
+   "Cramming",
+   "Testing yourself"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Psychology",
+  "stage": "Emotions & Motivation",
+  "text": "Which brain structure is strongly linked to fear processing?",
+  "options": [
+   "Hippocampus",
+   "Thalamus",
+   "Amygdala",
+   "Cerebellum"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Psychology",
+  "stage": "Emotions & Motivation",
+  "text": "Intrinsic motivation comes from:",
+  "options": [
+   "Competition only",
+   "Punishment",
+   "Rewards from others",
+   "Inside the person"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Psychology",
+  "stage": "Emotions & Motivation",
+  "text": "Which theory says emotions follow physiological arousal?",
+  "options": [
+   "Drive reduction theory",
+   "Schachter–Singer theory",
+   "Cannon–Bard theory",
+   "James–Lange theory"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Psychology",
+  "stage": "Emotions & Motivation",
+  "text": "Maslow's most basic level of needs is:",
+  "options": [
+   "Self-actualization",
+   "Physiological needs",
+   "Safety",
+   "Esteem"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Psychology",
+  "stage": "Emotions & Motivation",
+  "text": "The Yerkes–Dodson law links performance and:",
+  "options": [
+   "Memory",
+   "Dreaming",
+   "Intelligence",
+   "Arousal"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Psychology",
+  "stage": "Emotions & Motivation",
+  "text": "Which hormone is linked to bonding and trust?",
+  "options": [
+   "Insulin",
+   "Oxytocin",
+   "Adrenaline",
+   "Cortisol"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Psychology",
+  "stage": "Emotions & Motivation",
+  "text": "Paul Ekman identified universal:",
+  "options": [
+   "IQ scores",
+   "Memory types",
+   "Facial expressions",
+   "Dream symbols"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Psychology",
+  "stage": "Emotions & Motivation",
+  "text": "Self-determination theory emphasizes autonomy, competence and:",
+  "options": [
+   "Relatedness",
+   "Fame",
+   "Power",
+   "Wealth"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "Psychology",
+  "stage": "Emotions & Motivation",
+  "text": "Which neurotransmitter is strongly linked to reward?",
+  "options": [
+   "Dopamine",
+   "Acetylcholine",
+   "Glutamate",
+   "GABA"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "Psychology",
+  "stage": "Emotions & Motivation",
+  "text": "The fight-or-flight response is driven by the:",
+  "options": [
+   "Parasympathetic nervous system",
+   "Sympathetic nervous system",
+   "Enteric system",
+   "Lymphatic system"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Psychology",
+  "stage": "Development",
+  "text": "Piaget's first stage of cognitive development is:",
+  "options": [
+   "Concrete operational",
+   "Formal operational",
+   "Preoperational",
+   "Sensorimotor"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Psychology",
+  "stage": "Development",
+  "text": "Object permanence develops in which Piaget stage?",
+  "options": [
+   "Formal operational",
+   "Preoperational",
+   "Sensorimotor",
+   "Concrete operational"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Psychology",
+  "stage": "Development",
+  "text": "Harry Harlow's monkey studies showed the importance of:",
+  "options": [
+   "Food only",
+   "Intelligence",
+   "Sleep",
+   "Contact comfort"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Psychology",
+  "stage": "Development",
+  "text": "Bowlby is associated with:",
+  "options": [
+   "Multiple intelligences",
+   "Cognitive dissonance",
+   "Attachment theory",
+   "Operant conditioning"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Psychology",
+  "stage": "Development",
+  "text": "Erikson's first stage is:",
+  "options": [
+   "Autonomy vs shame",
+   "Initiative vs guilt",
+   "Identity vs confusion",
+   "Trust vs mistrust"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Psychology",
+  "stage": "Development",
+  "text": "Vygotsky's zone of proximal development refers to:",
+  "options": [
+   "A brain region",
+   "An age range",
+   "What a learner can do with guidance",
+   "A memory test"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Psychology",
+  "stage": "Development",
+  "text": "Conservation is understood in which Piaget stage?",
+  "options": [
+   "Sensorimotor",
+   "Preoperational",
+   "Formal operational",
+   "Concrete operational"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Psychology",
+  "stage": "Development",
+  "text": "Imprinting in birds was famously studied by:",
+  "options": [
+   "Jean Piaget",
+   "B.F. Skinner",
+   "Albert Bandura",
+   "Konrad Lorenz"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Psychology",
+  "stage": "Development",
+  "text": "The Strange Situation test assesses:",
+  "options": [
+   "Memory",
+   "IQ",
+   "Aggression",
+   "Attachment style"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Psychology",
+  "stage": "Development",
+  "text": "Identity vs role confusion is most associated with:",
+  "options": [
+   "Toddlerhood",
+   "Adolescence",
+   "Old age",
+   "Infancy"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Psychology",
+  "stage": "Personality & Intelligence",
+  "text": "Which of these is NOT one of the Big Five traits?",
+  "options": [
+   "Openness",
+   "Conscientiousness",
+   "Dominance",
+   "Neuroticism"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Psychology",
+  "stage": "Personality & Intelligence",
+  "text": "Who proposed the theory of multiple intelligences?",
+  "options": [
+   "Raymond Cattell",
+   "Lewis Terman",
+   "Howard Gardner",
+   "Alfred Binet"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Psychology",
+  "stage": "Personality & Intelligence",
+  "text": "Who created the first practical intelligence test?",
+  "options": [
+   "Sigmund Freud",
+   "Carl Jung",
+   "B.F. Skinner",
+   "Alfred Binet"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Psychology",
+  "stage": "Personality & Intelligence",
+  "text": "Introversion and extraversion were popularized by:",
+  "options": [
+   "Jean Piaget",
+   "Carl Jung",
+   "Albert Bandura",
+   "Abraham Maslow"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Psychology",
+  "stage": "Personality & Intelligence",
+  "text": "Freud's three parts of personality are the id, the ego and the:",
+  "options": [
+   "Psyche",
+   "Self",
+   "Superego",
+   "Alter ego"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Psychology",
+  "stage": "Personality & Intelligence",
+  "text": "The MMPI is a test of:",
+  "options": [
+   "Personality and psychopathology",
+   "Aptitude",
+   "Intelligence",
+   "Memory"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "Psychology",
+  "stage": "Personality & Intelligence",
+  "text": "Emotional intelligence was popularized by:",
+  "options": [
+   "Carl Rogers",
+   "Daniel Goleman",
+   "Howard Gardner",
+   "Hans Eysenck"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Psychology",
+  "stage": "Personality & Intelligence",
+  "text": "Which trait describes being organized and dependable?",
+  "options": [
+   "Conscientiousness",
+   "Openness",
+   "Agreeableness",
+   "Neuroticism"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "Psychology",
+  "stage": "Personality & Intelligence",
+  "text": "IQ tests are designed so the average score is:",
+  "options": [
+   "200",
+   "50",
+   "150",
+   "100"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Psychology",
+  "stage": "Personality & Intelligence",
+  "text": "Spearman proposed a general intelligence factor called:",
+  "options": [
+   "g",
+   "IQ",
+   "Q",
+   "EQ"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "Psychology",
+  "stage": "Social Psychology",
+  "text": "Who led the Stanford Prison Experiment?",
+  "options": [
+   "Stanley Milgram",
+   "Philip Zimbardo",
+   "Albert Bandura",
+   "Solomon Asch"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Psychology",
+  "stage": "Social Psychology",
+  "text": "Milgram's famous experiments studied:",
+  "options": [
+   "Dreaming",
+   "Memory",
+   "Obedience to authority",
+   "Intelligence"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Psychology",
+  "stage": "Social Psychology",
+  "text": "The bystander effect says people help less when:",
+  "options": [
+   "They are tired",
+   "They are paid",
+   "They are alone",
+   "Others are present"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Psychology",
+  "stage": "Social Psychology",
+  "text": "The halo effect is when:",
+  "options": [
+   "We forget faces",
+   "We fear strangers",
+   "We copy others",
+   "One positive trait colors our view of a person"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Psychology",
+  "stage": "Social Psychology",
+  "text": "Asch's line experiments studied:",
+  "options": [
+   "Memory",
+   "Obedience",
+   "Attraction",
+   "Conformity"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Psychology",
+  "stage": "Social Psychology",
+  "text": "The fundamental attribution error is overestimating:",
+  "options": [
+   "Effort over talent",
+   "Personality over situation",
+   "Memory over attention",
+   "Luck over skill"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Psychology",
+  "stage": "Social Psychology",
+  "text": "A self-fulfilling prophecy is a belief that:",
+  "options": [
+   "Predicts the weather",
+   "Causes itself to come true",
+   "Fades with time",
+   "Is always false"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Psychology",
+  "stage": "Social Psychology",
+  "text": "Groupthink prioritizes:",
+  "options": [
+   "Individuality",
+   "Speed only",
+   "Debate over agreement",
+   "Harmony over critical thinking"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Psychology",
+  "stage": "Social Psychology",
+  "text": "Cognitive dissonance theory was proposed by:",
+  "options": [
+   "Kurt Lewin",
+   "Solomon Asch",
+   "Stanley Milgram",
+   "Leon Festinger"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Psychology",
+  "stage": "Social Psychology",
+  "text": "The mere exposure effect says we tend to like things more when we:",
+  "options": [
+   "See them repeatedly",
+   "See them once",
+   "Pay more",
+   "Find them rare"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "Psychology",
+  "stage": "Clinical Psychology",
+  "text": "CBT stands for:",
+  "options": [
+   "Clinical Brain Training",
+   "Cognitive Behavioral Therapy",
+   "Controlled Behavior Treatment",
+   "Cognitive Brain Test"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Psychology",
+  "stage": "Clinical Psychology",
+  "text": "Which disorder involves persistent worry about many everyday things?",
+  "options": [
+   "OCD",
+   "Bipolar disorder",
+   "Generalized anxiety disorder",
+   "PTSD"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Psychology",
+  "stage": "Clinical Psychology",
+  "text": "Post-traumatic stress disorder can develop after:",
+  "options": [
+   "A long holiday",
+   "A change in diet",
+   "A traumatic event",
+   "A new hobby"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Psychology",
+  "stage": "Clinical Psychology",
+  "text": "Which manual is widely used to classify mental disorders in the US?",
+  "options": [
+   "SAT",
+   "PMS",
+   "MRI",
+   "DSM"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Psychology",
+  "stage": "Clinical Psychology",
+  "text": "Phobias are:",
+  "options": [
+   "Learning styles",
+   "Intense irrational fears",
+   "Memory problems",
+   "Sleep stages"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Psychology",
+  "stage": "Clinical Psychology",
+  "text": "Which therapy gradually exposes people to feared stimuli?",
+  "options": [
+   "Art therapy",
+   "Exposure therapy",
+   "Psychoanalysis",
+   "Reality therapy"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Psychology",
+  "stage": "Clinical Psychology",
+  "text": "Bipolar disorder involves shifts between:",
+  "options": [
+   "Sleep and wake",
+   "Mania and depression",
+   "Hot and cold",
+   "Memory and forgetting"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Psychology",
+  "stage": "Clinical Psychology",
+  "text": "The placebo effect shows that:",
+  "options": [
+   "Sugar cures illness",
+   "Medicine never works",
+   "Expectations can change outcomes",
+   "Pain is imaginary"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Psychology",
+  "stage": "Clinical Psychology",
+  "text": "Schizophrenia is characterized by:",
+  "options": [
+   "A love of routine",
+   "Disruptions in thinking, perception and emotion",
+   "Fear of heights",
+   "Poor handwriting"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Psychology",
+  "stage": "Clinical Psychology",
+  "text": "SSRIs mainly target which neurotransmitter?",
+  "options": [
+   "Dopamine only",
+   "Serotonin",
+   "Insulin",
+   "Cortisol"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Psychology",
+  "stage": "Research Methods",
+  "text": "A correlation shows:",
+  "options": [
+   "Proven causation",
+   "No relationship",
+   "A relationship between variables",
+   "Experimental control"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Psychology",
+  "stage": "Research Methods",
+  "text": "Which method can show cause and effect?",
+  "options": [
+   "Experiment",
+   "Correlation",
+   "Survey",
+   "Case study"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "Psychology",
+  "stage": "Research Methods",
+  "text": "A hypothesis is:",
+  "options": [
+   "A testable prediction",
+   "A random guess",
+   "A conclusion",
+   "A proven fact"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "Psychology",
+  "stage": "Research Methods",
+  "text": "The control group in an experiment:",
+  "options": [
+   "Does not receive the treatment",
+   "Is the largest",
+   "Is the youngest",
+   "Receives the treatment"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "Psychology",
+  "stage": "Research Methods",
+  "text": "A double-blind study means:",
+  "options": [
+   "Two researchers observe",
+   "Neither participants nor researchers know group assignment",
+   "Participants are tested twice",
+   "Two surveys are used"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Psychology",
+  "stage": "Research Methods",
+  "text": "A p-value below 0.05 usually indicates:",
+  "options": [
+   "A statistically significant result",
+   "A large effect",
+   "A biased sample",
+   "Proof of causation"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "Psychology",
+  "stage": "Research Methods",
+  "text": "The replication crisis refers to:",
+  "options": [
+   "Slow publishing",
+   "Failure to reproduce many study results",
+   "Faulty equipment",
+   "Too many participants"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Psychology",
+  "stage": "Research Methods",
+  "text": "The Dunning–Kruger effect describes:",
+  "options": [
+   "Memory loss with age",
+   "Low performers overestimating their ability",
+   "Experts always being right",
+   "Crowds being wiser"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Psychology",
+  "stage": "Research Methods",
+  "text": "Informed consent means participants:",
+  "options": [
+   "Are deceived",
+   "Are unaware",
+   "Agree after knowing the study's risks",
+   "Are paid"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Psychology",
+  "stage": "Research Methods",
+  "text": "Random assignment helps to:",
+  "options": [
+   "Increase sample size",
+   "Speed up testing",
+   "Make groups equivalent at the start",
+   "Remove ethics rules"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Geography",
+  "stage": "Continents & Oceans",
+  "text": "Which is the largest continent by area?",
+  "options": [
+   "Europe",
+   "Africa",
+   "Asia",
+   "North America"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Geography",
+  "stage": "Continents & Oceans",
+  "text": "Which is the smallest continent by area?",
+  "options": [
+   "Europe",
+   "Antarctica",
+   "South America",
+   "Australia (Oceania)"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Geography",
+  "stage": "Continents & Oceans",
+  "text": "Which ocean lies between Africa and Australia?",
+  "options": [
+   "Pacific Ocean",
+   "Indian Ocean",
+   "Arctic Ocean",
+   "Atlantic Ocean"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Geography",
+  "stage": "Continents & Oceans",
+  "text": "Which imaginary line divides Earth into northern and southern hemispheres?",
+  "options": [
+   "The Equator",
+   "Tropic of Cancer",
+   "International Date Line",
+   "Prime Meridian"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "Geography",
+  "stage": "Continents & Oceans",
+  "text": "Which is the smallest ocean?",
+  "options": [
+   "Southern Ocean",
+   "Arctic Ocean",
+   "Indian Ocean",
+   "Atlantic Ocean"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Geography",
+  "stage": "Continents & Oceans",
+  "text": "Which continent is the coldest?",
+  "options": [
+   "Asia",
+   "Europe",
+   "North America",
+   "Antarctica"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Geography",
+  "stage": "Continents & Oceans",
+  "text": "On which continent is Egypt located?",
+  "options": [
+   "South America",
+   "Asia",
+   "Africa",
+   "Europe"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Geography",
+  "stage": "Continents & Oceans",
+  "text": "Which continent has the most countries?",
+  "options": [
+   "Asia",
+   "Europe",
+   "Africa",
+   "South America"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Geography",
+  "stage": "Continents & Oceans",
+  "text": "The Atlantic Ocean lies between the Americas and:",
+  "options": [
+   "Antarctica and Asia",
+   "Europe and Africa",
+   "Asia and Australia",
+   "Africa and Asia only"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Geography",
+  "stage": "Continents & Oceans",
+  "text": "Which continent is home to the Amazon rainforest?",
+  "options": [
+   "Australia",
+   "South America",
+   "Africa",
+   "Asia"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Geography",
+  "stage": "Capitals I",
+  "text": "What is the capital of Japan?",
+  "options": [
+   "Tokyo",
+   "Kyoto",
+   "Seoul",
+   "Osaka"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "Geography",
+  "stage": "Capitals I",
+  "text": "What is the capital of France?",
+  "options": [
+   "Lyon",
+   "Nice",
+   "Marseille",
+   "Paris"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Geography",
+  "stage": "Capitals I",
+  "text": "What is the capital of Egypt?",
+  "options": [
+   "Cairo",
+   "Alexandria",
+   "Luxor",
+   "Giza"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "Geography",
+  "stage": "Capitals I",
+  "text": "What is the capital of Canada?",
+  "options": [
+   "Montreal",
+   "Ottawa",
+   "Vancouver",
+   "Toronto"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Geography",
+  "stage": "Capitals I",
+  "text": "What is the capital of Australia?",
+  "options": [
+   "Perth",
+   "Canberra",
+   "Melbourne",
+   "Sydney"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Geography",
+  "stage": "Capitals I",
+  "text": "What is the capital of Italy?",
+  "options": [
+   "Rome",
+   "Venice",
+   "Milan",
+   "Naples"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "Geography",
+  "stage": "Capitals I",
+  "text": "What is the capital of Germany?",
+  "options": [
+   "Munich",
+   "Berlin",
+   "Frankfurt",
+   "Hamburg"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Geography",
+  "stage": "Capitals I",
+  "text": "What is the capital of India?",
+  "options": [
+   "Kolkata",
+   "Mumbai",
+   "New Delhi",
+   "Chennai"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Geography",
+  "stage": "Capitals I",
+  "text": "What is the capital of Spain?",
+  "options": [
+   "Madrid",
+   "Seville",
+   "Valencia",
+   "Barcelona"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "Geography",
+  "stage": "Capitals I",
+  "text": "What is the capital of the United Kingdom?",
+  "options": [
+   "Edinburgh",
+   "London",
+   "Manchester",
+   "Liverpool"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Geography",
+  "stage": "Rivers & Mountains",
+  "text": "The Nile flows north into which sea?",
+  "options": [
+   "Red Sea",
+   "Mediterranean Sea",
+   "Black Sea",
+   "Caspian Sea"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Geography",
+  "stage": "Rivers & Mountains",
+  "text": "Which is the longest river in South America?",
+  "options": [
+   "Magdalena",
+   "Orinoco",
+   "Amazon",
+   "Parana"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Geography",
+  "stage": "Rivers & Mountains",
+  "text": "Mount Everest belongs to which mountain range?",
+  "options": [
+   "Andes",
+   "Alps",
+   "Himalayas",
+   "Rockies"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Geography",
+  "stage": "Rivers & Mountains",
+  "text": "Which mountains traditionally separate Europe and Asia in Russia?",
+  "options": [
+   "Alps",
+   "Ural Mountains",
+   "Carpathians",
+   "Pyrenees"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Geography",
+  "stage": "Rivers & Mountains",
+  "text": "Which river flows through London?",
+  "options": [
+   "Rhine",
+   "Thames",
+   "Danube",
+   "Seine"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Geography",
+  "stage": "Rivers & Mountains",
+  "text": "Mount Kilimanjaro is what type of mountain?",
+  "options": [
+   "Plateau",
+   "Fold mountain",
+   "Dormant volcano",
+   "Block mountain"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Geography",
+  "stage": "Rivers & Mountains",
+  "text": "Which is the longest river in Asia?",
+  "options": [
+   "Yangtze",
+   "Indus",
+   "Mekong",
+   "Ganges"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "Geography",
+  "stage": "Rivers & Mountains",
+  "text": "The Andes mountain range is in:",
+  "options": [
+   "Europe",
+   "Asia",
+   "Africa",
+   "South America"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Geography",
+  "stage": "Rivers & Mountains",
+  "text": "The Danube flows through several:",
+  "options": [
+   "European capitals",
+   "American states",
+   "African deserts",
+   "Asian plains"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "Geography",
+  "stage": "Rivers & Mountains",
+  "text": "Which river forms much of the border between Texas and Mexico?",
+  "options": [
+   "Missouri",
+   "Rio Grande",
+   "Mississippi",
+   "Colorado River"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Geography",
+  "stage": "Africa",
+  "text": "Lake Victoria is shared by Kenya, Uganda and:",
+  "options": [
+   "Rwanda",
+   "Tanzania",
+   "Ethiopia",
+   "Zambia"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Geography",
+  "stage": "Africa",
+  "text": "The Great Rift Valley runs through which continent?",
+  "options": [
+   "Europe",
+   "Africa",
+   "South America",
+   "Australia"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Geography",
+  "stage": "Africa",
+  "text": "Which city is the capital of Senegal?",
+  "options": [
+   "Dakar",
+   "Lagos",
+   "Accra",
+   "Abidjan"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "Geography",
+  "stage": "Africa",
+  "text": "Timbuktu is a historic city in:",
+  "options": [
+   "Niger",
+   "Chad",
+   "Mali",
+   "Senegal"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Geography",
+  "stage": "Africa",
+  "text": "What is the capital of Ethiopia?",
+  "options": [
+   "Mogadishu",
+   "Khartoum",
+   "Asmara",
+   "Addis Ababa"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Geography",
+  "stage": "Africa",
+  "text": "What is the official capital of Tanzania?",
+  "options": [
+   "Dodoma",
+   "Dar es Salaam",
+   "Zanzibar",
+   "Arusha"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "Geography",
+  "stage": "Africa",
+  "text": "The Serengeti National Park is mainly in:",
+  "options": [
+   "Uganda",
+   "Kenya",
+   "Zambia",
+   "Tanzania"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Geography",
+  "stage": "Africa",
+  "text": "Which strait separates Africa from Europe near Spain?",
+  "options": [
+   "Bosphorus",
+   "Strait of Gibraltar",
+   "Strait of Hormuz",
+   "Bering Strait"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Geography",
+  "stage": "Africa",
+  "text": "Which city is South Africa's executive capital?",
+  "options": [
+   "Johannesburg",
+   "Pretoria",
+   "Cape Town",
+   "Durban"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Geography",
+  "stage": "Africa",
+  "text": "Mount Kenya is the second-highest mountain in:",
+  "options": [
+   "South America",
+   "Europe",
+   "Africa",
+   "Asia"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Geography",
+  "stage": "Europe & Asia",
+  "text": "Which is the largest country in the world by area?",
+  "options": [
+   "China",
+   "Russia",
+   "United States",
+   "Canada"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Geography",
+  "stage": "Europe & Asia",
+  "text": "The Mediterranean Sea lies between Europe and:",
+  "options": [
+   "Africa",
+   "Antarctica",
+   "South America",
+   "Australia"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "Geography",
+  "stage": "Europe & Asia",
+  "text": "What is the capital of Turkey?",
+  "options": [
+   "Izmir",
+   "Ankara",
+   "Istanbul",
+   "Bursa"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Geography",
+  "stage": "Europe & Asia",
+  "text": "What is the capital of Thailand?",
+  "options": [
+   "Chiang Mai",
+   "Bangkok",
+   "Phuket",
+   "Pattaya"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Geography",
+  "stage": "Europe & Asia",
+  "text": "The Dead Sea borders Israel and which other country?",
+  "options": [
+   "Jordan",
+   "Egypt",
+   "Syria",
+   "Lebanon"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "Geography",
+  "stage": "Europe & Asia",
+  "text": "Which is the longest river in Europe?",
+  "options": [
+   "Seine",
+   "Volga",
+   "Danube",
+   "Rhine"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Geography",
+  "stage": "Europe & Asia",
+  "text": "Which two countries share the Iberian Peninsula?",
+  "options": [
+   "Greece and Turkey",
+   "France and Italy",
+   "Spain and Portugal",
+   "Sweden and Norway"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Geography",
+  "stage": "Europe & Asia",
+  "text": "The Gobi Desert lies mostly in Mongolia and:",
+  "options": [
+   "Saudi Arabia",
+   "India",
+   "China",
+   "Iran"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Geography",
+  "stage": "Europe & Asia",
+  "text": "Which country is made up of more than 17,000 islands?",
+  "options": [
+   "Indonesia",
+   "Greece",
+   "Japan",
+   "Philippines"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "Geography",
+  "stage": "Europe & Asia",
+  "text": "What is the capital of South Korea?",
+  "options": [
+   "Busan",
+   "Seoul",
+   "Pyongyang",
+   "Incheon"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Geography",
+  "stage": "Americas & Oceania",
+  "text": "What is the capital of Brazil?",
+  "options": [
+   "Salvador",
+   "Rio de Janeiro",
+   "Brasilia",
+   "Sao Paulo"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Geography",
+  "stage": "Americas & Oceania",
+  "text": "What is the capital of Argentina?",
+  "options": [
+   "Cordoba",
+   "Santiago",
+   "Buenos Aires",
+   "Lima"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Geography",
+  "stage": "Americas & Oceania",
+  "text": "Machu Picchu is located in:",
+  "options": [
+   "Bolivia",
+   "Mexico",
+   "Peru",
+   "Chile"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Geography",
+  "stage": "Americas & Oceania",
+  "text": "Which is the largest country in South America?",
+  "options": [
+   "Argentina",
+   "Colombia",
+   "Peru",
+   "Brazil"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Geography",
+  "stage": "Americas & Oceania",
+  "text": "What is the capital of Mexico?",
+  "options": [
+   "Cancun",
+   "Monterrey",
+   "Mexico City",
+   "Guadalajara"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Geography",
+  "stage": "Americas & Oceania",
+  "text": "What is the capital of New Zealand?",
+  "options": [
+   "Auckland",
+   "Wellington",
+   "Hamilton",
+   "Christchurch"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Geography",
+  "stage": "Americas & Oceania",
+  "text": "The Panama Canal connects which two oceans?",
+  "options": [
+   "Indian and Pacific",
+   "Pacific and Arctic",
+   "Atlantic and Pacific",
+   "Atlantic and Indian"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Geography",
+  "stage": "Americas & Oceania",
+  "text": "Which Great Lake lies entirely within the United States?",
+  "options": [
+   "Lake Erie",
+   "Lake Michigan",
+   "Lake Superior",
+   "Lake Ontario"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Geography",
+  "stage": "Americas & Oceania",
+  "text": "Which island nation lies just south of Florida?",
+  "options": [
+   "Jamaica",
+   "Cuba",
+   "Dominican Republic",
+   "Haiti"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Geography",
+  "stage": "Americas & Oceania",
+  "text": "Uluru is a famous landmark in:",
+  "options": [
+   "Papua New Guinea",
+   "New Zealand",
+   "Fiji",
+   "Australia"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Geography",
+  "stage": "Capitals II",
+  "text": "What is the capital of Kazakhstan?",
+  "options": [
+   "Tashkent",
+   "Astana",
+   "Bishkek",
+   "Almaty"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Geography",
+  "stage": "Capitals II",
+  "text": "What is the capital of Zambia?",
+  "options": [
+   "Livingstone",
+   "Ndola",
+   "Kitwe",
+   "Lusaka"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Geography",
+  "stage": "Capitals II",
+  "text": "What is the capital of Myanmar?",
+  "options": [
+   "Yangon",
+   "Bago",
+   "Mandalay",
+   "Naypyidaw"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Geography",
+  "stage": "Capitals II",
+  "text": "What is the capital of Morocco?",
+  "options": [
+   "Fez",
+   "Rabat",
+   "Casablanca",
+   "Marrakesh"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Geography",
+  "stage": "Capitals II",
+  "text": "What is the capital of Vietnam?",
+  "options": [
+   "Hanoi",
+   "Da Nang",
+   "Hue",
+   "Ho Chi Minh City"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "Geography",
+  "stage": "Capitals II",
+  "text": "What is the capital of Peru?",
+  "options": [
+   "Quito",
+   "Arequipa",
+   "Cusco",
+   "Lima"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Geography",
+  "stage": "Capitals II",
+  "text": "What is the capital of Mozambique?",
+  "options": [
+   "Maputo",
+   "Lichinga",
+   "Nampula",
+   "Beira"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "Geography",
+  "stage": "Capitals II",
+  "text": "What is the capital of Pakistan?",
+  "options": [
+   "Lahore",
+   "Islamabad",
+   "Peshawar",
+   "Karachi"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Geography",
+  "stage": "Capitals II",
+  "text": "What is the capital of Sweden?",
+  "options": [
+   "Malmo",
+   "Gothenburg",
+   "Uppsala",
+   "Stockholm"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Geography",
+  "stage": "Capitals II",
+  "text": "What is the capital of Burkina Faso?",
+  "options": [
+   "Ouagadougou",
+   "Bobo-Dioulasso",
+   "Niamey",
+   "Bamako"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "Geography",
+  "stage": "Climate & Biomes",
+  "text": "Which biome is hot and dry with little rainfall?",
+  "options": [
+   "Desert",
+   "Taiga",
+   "Tundra",
+   "Rainforest"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "Geography",
+  "stage": "Climate & Biomes",
+  "text": "Tropical rainforests are mostly found near the:",
+  "options": [
+   "Arctic Circle",
+   "Equator",
+   "Poles",
+   "Tropic of Cancer"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Geography",
+  "stage": "Climate & Biomes",
+  "text": "Which biome has permafrost?",
+  "options": [
+   "Tundra",
+   "Temperate forest",
+   "Desert",
+   "Savanna"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "Geography",
+  "stage": "Climate & Biomes",
+  "text": "The Serengeti is an example of a:",
+  "options": [
+   "Tundra",
+   "Taiga",
+   "Chaparral",
+   "Savanna"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Geography",
+  "stage": "Climate & Biomes",
+  "text": "Which seasonal wind brings summer rain to South Asia?",
+  "options": [
+   "Mistral",
+   "Trade wind",
+   "Monsoon",
+   "Chinook"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Geography",
+  "stage": "Climate & Biomes",
+  "text": "Average weather over a long period is called:",
+  "options": [
+   "Weather",
+   "Season",
+   "Climate",
+   "Forecast"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Geography",
+  "stage": "Climate & Biomes",
+  "text": "In which layer of the atmosphere do we live?",
+  "options": [
+   "Troposphere",
+   "Thermosphere",
+   "Mesosphere",
+   "Stratosphere"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "Geography",
+  "stage": "Climate & Biomes",
+  "text": "The greenhouse effect is caused by gases that:",
+  "options": [
+   "Cool the Earth",
+   "Trap heat",
+   "Make rain",
+   "Reflect all sunlight"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Geography",
+  "stage": "Climate & Biomes",
+  "text": "The Intertropical Convergence Zone is a belt of:",
+  "options": [
+   "Low pressure near the equator",
+   "Ocean currents",
+   "High pressure at the poles",
+   "Jet streams"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "Geography",
+  "stage": "Climate & Biomes",
+  "text": "El Nino involves unusual warming of the:",
+  "options": [
+   "Equatorial Pacific Ocean",
+   "Indian Ocean",
+   "Arctic Ocean",
+   "Atlantic Ocean"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "Geography",
+  "stage": "Physical Geography",
+  "text": "The Earth's outermost solid layer is the:",
+  "options": [
+   "Crust",
+   "Inner core",
+   "Mantle",
+   "Outer core"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "Geography",
+  "stage": "Physical Geography",
+  "text": "Tectonic plates move because of:",
+  "options": [
+   "The Moon's gravity",
+   "Wind",
+   "Ocean tides",
+   "Mantle convection"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Geography",
+  "stage": "Physical Geography",
+  "text": "The Ring of Fire surrounds the:",
+  "options": [
+   "Pacific Ocean",
+   "Arctic Ocean",
+   "Atlantic Ocean",
+   "Indian Ocean"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "Geography",
+  "stage": "Physical Geography",
+  "text": "In the East African Rift, plates are:",
+  "options": [
+   "Pulling apart",
+   "Colliding",
+   "Stationary",
+   "Sliding past"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "Geography",
+  "stage": "Physical Geography",
+  "text": "Which scale measures the observed effects of an earthquake?",
+  "options": [
+   "Mohs scale",
+   "Beaufort scale",
+   "Mercalli scale",
+   "Kelvin scale"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Geography",
+  "stage": "Physical Geography",
+  "text": "A delta forms by:",
+  "options": [
+   "Glacial melting",
+   "Volcanic eruption",
+   "Cliff erosion",
+   "Sediment deposited at a river mouth"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Geography",
+  "stage": "Physical Geography",
+  "text": "Stalactites form in:",
+  "options": [
+   "Caves",
+   "Rivers",
+   "Glaciers",
+   "Deserts"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "Geography",
+  "stage": "Physical Geography",
+  "text": "Limestone is which type of rock?",
+  "options": [
+   "Volcanic",
+   "Sedimentary",
+   "Metamorphic",
+   "Igneous"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Geography",
+  "stage": "Physical Geography",
+  "text": "Which is the longest mountain range on Earth, including underwater?",
+  "options": [
+   "Rockies",
+   "Andes",
+   "Himalayas",
+   "Mid-ocean ridge"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Geography",
+  "stage": "Physical Geography",
+  "text": "The Mohorovicic discontinuity separates the crust from the:",
+  "options": [
+   "Atmosphere",
+   "Inner core",
+   "Outer core",
+   "Mantle"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Geography",
+  "stage": "Expert Geography",
+  "text": "Which country has the longest coastline?",
+  "options": [
+   "Russia",
+   "Indonesia",
+   "Australia",
+   "Canada"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Geography",
+  "stage": "Expert Geography",
+  "text": "Which is the deepest lake in the world?",
+  "options": [
+   "Lake Superior",
+   "Lake Baikal",
+   "Caspian Sea",
+   "Lake Tanganyika"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Geography",
+  "stage": "Expert Geography",
+  "text": "Which is the largest landlocked country in the world?",
+  "options": [
+   "Mongolia",
+   "Kazakhstan",
+   "Chad",
+   "Niger"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Geography",
+  "stage": "Expert Geography",
+  "text": "The Atacama Desert lies mainly in:",
+  "options": [
+   "Peru",
+   "Argentina",
+   "Bolivia",
+   "Chile"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Geography",
+  "stage": "Expert Geography",
+  "text": "Which is the deepest lake in Africa?",
+  "options": [
+   "Lake Victoria",
+   "Lake Tanganyika",
+   "Lake Malawi",
+   "Lake Turkana"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Geography",
+  "stage": "Expert Geography",
+  "text": "How many countries border the Caspian Sea?",
+  "options": [
+   "3",
+   "6",
+   "4",
+   "5"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Geography",
+  "stage": "Expert Geography",
+  "text": "The Prime Meridian passes through which London observatory?",
+  "options": [
+   "Richmond",
+   "Wimbledon",
+   "Kew",
+   "Greenwich"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Geography",
+  "stage": "Expert Geography",
+  "text": "Which country contains the largest share of the Amazon rainforest?",
+  "options": [
+   "Colombia",
+   "Bolivia",
+   "Peru",
+   "Brazil"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Geography",
+  "stage": "Expert Geography",
+  "text": "Which is the largest desert in the world, including polar deserts?",
+  "options": [
+   "Antarctic Desert",
+   "Sahara",
+   "Gobi",
+   "Arabian Desert"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "Geography",
+  "stage": "Expert Geography",
+  "text": "Which country is also a continent?",
+  "options": [
+   "Iceland",
+   "Greenland",
+   "Australia",
+   "Antarctica"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Health",
+  "stage": "Body Basics",
+  "text": "Which body part do we use to hear?",
+  "options": [
+   "Nose",
+   "Tongue",
+   "Eyes",
+   "Ears"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Health",
+  "stage": "Body Basics",
+  "text": "How many chambers does the human heart have?",
+  "options": [
+   "2",
+   "4",
+   "3",
+   "6"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Health",
+  "stage": "Body Basics",
+  "text": "Which organs help us breathe?",
+  "options": [
+   "Kidneys",
+   "Lungs",
+   "Liver",
+   "Stomach"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Health",
+  "stage": "Body Basics",
+  "text": "Which organ is responsible for thinking?",
+  "options": [
+   "Lungs",
+   "Stomach",
+   "Heart",
+   "Brain"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Health",
+  "stage": "Body Basics",
+  "text": "How many traditional senses do humans have?",
+  "options": [
+   "3",
+   "4",
+   "5",
+   "7"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Health",
+  "stage": "Body Basics",
+  "text": "What gives the body its structure and support?",
+  "options": [
+   "Hair",
+   "Bones",
+   "Blood",
+   "Nails"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Health",
+  "stage": "Body Basics",
+  "text": "Which organ breaks down food using acid?",
+  "options": [
+   "Lungs",
+   "Stomach",
+   "Heart",
+   "Brain"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Health",
+  "stage": "Body Basics",
+  "text": "Which liquid carries oxygen around the body?",
+  "options": [
+   "Urine",
+   "Saliva",
+   "Sweat",
+   "Blood"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Health",
+  "stage": "Body Basics",
+  "text": "How many teeth does a typical adult have?",
+  "options": [
+   "36",
+   "30",
+   "32",
+   "28"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Health",
+  "stage": "Body Basics",
+  "text": "Which organ is the body's first barrier against germs?",
+  "options": [
+   "Heart",
+   "Liver",
+   "Skin",
+   "Pancreas"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Health",
+  "stage": "Nutrition Basics",
+  "text": "Which nutrient is the body's main source of energy?",
+  "options": [
+   "Vitamins",
+   "Minerals",
+   "Fiber",
+   "Carbohydrates"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Health",
+  "stage": "Nutrition Basics",
+  "text": "Which macronutrient helps build muscle?",
+  "options": [
+   "Water",
+   "Sugar",
+   "Salt",
+   "Protein"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Health",
+  "stage": "Nutrition Basics",
+  "text": "Which vitamin is found in oranges?",
+  "options": [
+   "Vitamin B12",
+   "Vitamin K",
+   "Vitamin D",
+   "Vitamin C"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Health",
+  "stage": "Nutrition Basics",
+  "text": "Which mineral is key for strong bones?",
+  "options": [
+   "Sodium",
+   "Calcium",
+   "Iron",
+   "Potassium"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Health",
+  "stage": "Nutrition Basics",
+  "text": "About what percentage of the adult human body is water?",
+  "options": [
+   "About 40%",
+   "About 90%",
+   "About 20%",
+   "About 60%"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Health",
+  "stage": "Nutrition Basics",
+  "text": "Which food is rich in protein?",
+  "options": [
+   "White sugar",
+   "Soda",
+   "Candy",
+   "Beans"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Health",
+  "stage": "Nutrition Basics",
+  "text": "Dietary fiber mainly supports:",
+  "options": [
+   "Digestion",
+   "Vision",
+   "Hearing",
+   "Hair growth"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "Health",
+  "stage": "Nutrition Basics",
+  "text": "Which type of fat is generally considered healthier?",
+  "options": [
+   "Trans fat",
+   "Fried fat",
+   "Hydrogenated fat",
+   "Unsaturated fat"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Health",
+  "stage": "Nutrition Basics",
+  "text": "Which food is a good source of calcium?",
+  "options": [
+   "Soda",
+   "Rice",
+   "Candy",
+   "Milk"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Health",
+  "stage": "Nutrition Basics",
+  "text": "What is the best main drink for hydration?",
+  "options": [
+   "Sweet tea",
+   "Energy drinks",
+   "Soda",
+   "Water"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Health",
+  "stage": "Sleep & Exercise",
+  "text": "How many hours of sleep do most adults need?",
+  "options": [
+   "4 to 5 hours",
+   "7 to 9 hours",
+   "2 to 3 hours",
+   "10 to 12 hours"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Health",
+  "stage": "Sleep & Exercise",
+  "text": "Regular exercise lowers the risk of:",
+  "options": [
+   "Sunburn",
+   "Heart disease",
+   "Colour blindness",
+   "Hiccups"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Health",
+  "stage": "Sleep & Exercise",
+  "text": "How much moderate activity per week do guidelines suggest for adults?",
+  "options": [
+   "At least 150 minutes",
+   "At least 20 minutes",
+   "At least 30 minutes",
+   "At least 600 minutes"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "Health",
+  "stage": "Sleep & Exercise",
+  "text": "Which type of exercise strengthens the heart?",
+  "options": [
+   "Only stretching",
+   "Aerobic exercise",
+   "Only napping",
+   "Only sitting"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Health",
+  "stage": "Sleep & Exercise",
+  "text": "Which hormone helps regulate sleep?",
+  "options": [
+   "Cortisol",
+   "Adrenaline",
+   "Melatonin",
+   "Insulin"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Health",
+  "stage": "Sleep & Exercise",
+  "text": "A warm-up before exercise helps to:",
+  "options": [
+   "Prepare muscles and lower injury risk",
+   "Increase height",
+   "Replace sleep",
+   "Burn all fat"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "Health",
+  "stage": "Sleep & Exercise",
+  "text": "Which sleep stage involves the most vivid dreaming?",
+  "options": [
+   "REM sleep",
+   "Stage 1",
+   "Deep sleep",
+   "Stage 2"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "Health",
+  "stage": "Sleep & Exercise",
+  "text": "Strength training helps build:",
+  "options": [
+   "Muscle and bone density",
+   "Only fat",
+   "Only flexibility",
+   "Only height"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "Health",
+  "stage": "Sleep & Exercise",
+  "text": "Screens before bed can disturb sleep by affecting:",
+  "options": [
+   "Iron",
+   "Melatonin",
+   "Calcium",
+   "Insulin"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Health",
+  "stage": "Sleep & Exercise",
+  "text": "Stretching mainly improves:",
+  "options": [
+   "IQ",
+   "Flexibility",
+   "Tooth strength",
+   "Bone count"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Health",
+  "stage": "Vitamins & Minerals",
+  "text": "A lack of vitamin C causes:",
+  "options": [
+   "Scurvy",
+   "Beriberi",
+   "Night blindness",
+   "Rickets"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "Health",
+  "stage": "Vitamins & Minerals",
+  "text": "A lack of vitamin D can cause:",
+  "options": [
+   "Anemia",
+   "Scurvy",
+   "Rickets",
+   "Goiter"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Health",
+  "stage": "Vitamins & Minerals",
+  "text": "A lack of vitamin A can cause:",
+  "options": [
+   "Night blindness",
+   "Scurvy",
+   "Rickets",
+   "Goiter"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "Health",
+  "stage": "Vitamins & Minerals",
+  "text": "Iron deficiency commonly causes:",
+  "options": [
+   "Anemia",
+   "Scurvy",
+   "Goiter",
+   "Rickets"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "Health",
+  "stage": "Vitamins & Minerals",
+  "text": "A lack of iodine can cause:",
+  "options": [
+   "Rickets",
+   "Scurvy",
+   "Anemia",
+   "Goiter"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Health",
+  "stage": "Vitamins & Minerals",
+  "text": "Which vitamin is vital for blood clotting?",
+  "options": [
+   "Vitamin D",
+   "Vitamin K",
+   "Vitamin C",
+   "Vitamin A"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Health",
+  "stage": "Vitamins & Minerals",
+  "text": "Which vitamin supports nerves and is found in animal foods?",
+  "options": [
+   "Vitamin D",
+   "Vitamin E",
+   "Vitamin C",
+   "Vitamin B12"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Health",
+  "stage": "Vitamins & Minerals",
+  "text": "Which mineral is part of hemoglobin?",
+  "options": [
+   "Iron",
+   "Sodium",
+   "Iodine",
+   "Calcium"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "Health",
+  "stage": "Vitamins & Minerals",
+  "text": "Which of these vitamins is fat-soluble?",
+  "options": [
+   "Vitamin C",
+   "Vitamin A",
+   "Vitamin B12",
+   "Vitamin B6"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Health",
+  "stage": "Vitamins & Minerals",
+  "text": "Folate is especially important during:",
+  "options": [
+   "Exams",
+   "Pregnancy",
+   "Old age only",
+   "Puberty only"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Health",
+  "stage": "Hygiene & Prevention",
+  "text": "How long should you wash your hands with soap?",
+  "options": [
+   "1 second",
+   "At least 20 seconds",
+   "2 hours",
+   "5 seconds"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Health",
+  "stage": "Hygiene & Prevention",
+  "text": "Vaccines work by:",
+  "options": [
+   "Replacing blood",
+   "Training the immune system",
+   "Killing all germs in the body",
+   "Removing toxins"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Health",
+  "stage": "Hygiene & Prevention",
+  "text": "Which mosquito genus spreads malaria?",
+  "options": [
+   "Aedes",
+   "Anopheles",
+   "Mansonia",
+   "Culex"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Health",
+  "stage": "Hygiene & Prevention",
+  "text": "Which is a good way to prevent malaria?",
+  "options": [
+   "Eating more sugar",
+   "Sleeping under insecticide-treated nets",
+   "Drinking more water",
+   "Wearing hats"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Health",
+  "stage": "Hygiene & Prevention",
+  "text": "How often should you brush your teeth?",
+  "options": [
+   "Once a week",
+   "Never",
+   "Twice a day",
+   "Once a month"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Health",
+  "stage": "Hygiene & Prevention",
+  "text": "Clean drinking water helps prevent:",
+  "options": [
+   "Cholera",
+   "Sunburn",
+   "Colour blindness",
+   "Scurvy"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "Health",
+  "stage": "Hygiene & Prevention",
+  "text": "Sneezing into your elbow helps:",
+  "options": [
+   "Clean teeth",
+   "Prevent spreading germs",
+   "Strengthen bones",
+   "Warm the air"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Health",
+  "stage": "Hygiene & Prevention",
+  "text": "Which is an example of a communicable disease?",
+  "options": [
+   "Type 2 diabetes",
+   "Scurvy",
+   "Tuberculosis",
+   "Osteoporosis"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Health",
+  "stage": "Hygiene & Prevention",
+  "text": "Sunscreen protects the skin against:",
+  "options": [
+   "Hunger",
+   "Cold",
+   "Noise",
+   "UV radiation"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Health",
+  "stage": "Hygiene & Prevention",
+  "text": "Childhood immunization usually starts:",
+  "options": [
+   "At or soon after birth",
+   "At age 10",
+   "At age 30",
+   "At age 18"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "Health",
+  "stage": "Organs & Systems",
+  "text": "Which system carries blood around the body?",
+  "options": [
+   "Digestive system",
+   "Circulatory system",
+   "Skeletal system",
+   "Nervous system"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Health",
+  "stage": "Organs & Systems",
+  "text": "Which organ makes insulin?",
+  "options": [
+   "Stomach",
+   "Kidney",
+   "Pancreas",
+   "Liver"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Health",
+  "stage": "Organs & Systems",
+  "text": "Where does most nutrient absorption take place?",
+  "options": [
+   "Esophagus",
+   "Stomach",
+   "Small intestine",
+   "Large intestine"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Health",
+  "stage": "Organs & Systems",
+  "text": "The main job of the respiratory system is:",
+  "options": [
+   "Digestion",
+   "Movement",
+   "Gas exchange",
+   "Hormone release"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Health",
+  "stage": "Organs & Systems",
+  "text": "Which is the longest part of the digestive tract?",
+  "options": [
+   "Large intestine",
+   "Small intestine",
+   "Stomach",
+   "Esophagus"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Health",
+  "stage": "Organs & Systems",
+  "text": "Which organ stores bile?",
+  "options": [
+   "Spleen",
+   "Gallbladder",
+   "Liver",
+   "Pancreas"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Health",
+  "stage": "Organs & Systems",
+  "text": "Alveoli are tiny air sacs in the:",
+  "options": [
+   "Kidneys",
+   "Heart",
+   "Stomach",
+   "Lungs"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Health",
+  "stage": "Organs & Systems",
+  "text": "Which protein in red blood cells carries oxygen?",
+  "options": [
+   "Keratin",
+   "Hemoglobin",
+   "Collagen",
+   "Insulin"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Health",
+  "stage": "Organs & Systems",
+  "text": "The spinal cord is part of the:",
+  "options": [
+   "Central nervous system",
+   "Endocrine system",
+   "Digestive system",
+   "Immune system"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "Health",
+  "stage": "Organs & Systems",
+  "text": "Which gland is called the master gland?",
+  "options": [
+   "Adrenal gland",
+   "Pancreas",
+   "Thyroid gland",
+   "Pituitary gland"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Health",
+  "stage": "Common Diseases",
+  "text": "Malaria is caused by a:",
+  "options": [
+   "Fungus",
+   "Virus",
+   "Parasite",
+   "Bacterium"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Health",
+  "stage": "Common Diseases",
+  "text": "Tuberculosis mainly affects the:",
+  "options": [
+   "Skin",
+   "Eyes",
+   "Lungs",
+   "Liver"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Health",
+  "stage": "Common Diseases",
+  "text": "Cholera is mainly spread through:",
+  "options": [
+   "Mosquito bites",
+   "Sneezing",
+   "Touch only",
+   "Contaminated water"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Health",
+  "stage": "Common Diseases",
+  "text": "HIV attacks which part of the immune system?",
+  "options": [
+   "Bone marrow only",
+   "Red blood cells",
+   "Platelets",
+   "CD4 T cells"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Health",
+  "stage": "Common Diseases",
+  "text": "Type 1 diabetes involves too little:",
+  "options": [
+   "Calcium",
+   "Insulin",
+   "Hemoglobin",
+   "Vitamin D"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Health",
+  "stage": "Common Diseases",
+  "text": "Hypertension means:",
+  "options": [
+   "Low blood sugar",
+   "Fast breathing",
+   "High blood pressure",
+   "Low iron"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Health",
+  "stage": "Common Diseases",
+  "text": "Which disease was declared eradicated worldwide in 1980?",
+  "options": [
+   "Malaria",
+   "Smallpox",
+   "Polio",
+   "Measles"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Health",
+  "stage": "Common Diseases",
+  "text": "Which virus causes COVID-19?",
+  "options": [
+   "Ebola",
+   "HIV",
+   "Influenza A",
+   "SARS-CoV-2"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Health",
+  "stage": "Common Diseases",
+  "text": "Anemia often means too few:",
+  "options": [
+   "Platelets",
+   "Red blood cells or hemoglobin",
+   "Hormones",
+   "White blood cells"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Health",
+  "stage": "Common Diseases",
+  "text": "Polio mainly affects the:",
+  "options": [
+   "Skin",
+   "Kidneys",
+   "Nervous system",
+   "Lungs"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Health",
+  "stage": "Mental Wellbeing",
+  "text": "Which habit can help reduce stress?",
+  "options": [
+   "Isolating yourself",
+   "Skipping meals",
+   "Regular exercise",
+   "Skipping sleep"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Health",
+  "stage": "Mental Wellbeing",
+  "text": "Talking to someone you trust when stressed is:",
+  "options": [
+   "A sign of weakness",
+   "Dangerous",
+   "A healthy coping strategy",
+   "Always useless"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Health",
+  "stage": "Mental Wellbeing",
+  "text": "Which practice involves focusing on the present moment?",
+  "options": [
+   "Rumination",
+   "Multitasking",
+   "Procrastination",
+   "Mindfulness"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Health",
+  "stage": "Mental Wellbeing",
+  "text": "Chronic stress can raise levels of:",
+  "options": [
+   "Calcium",
+   "Insulin only",
+   "Oxygen",
+   "Cortisol"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Health",
+  "stage": "Mental Wellbeing",
+  "text": "Which of these supports good mental health?",
+  "options": [
+   "Constant comparison",
+   "Isolation",
+   "Sleep, activity and social connection",
+   "Skipping rest"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Health",
+  "stage": "Mental Wellbeing",
+  "text": "Anxiety is best described as:",
+  "options": [
+   "Excessive worry or fear",
+   "A lack of sleep",
+   "A vitamin deficiency",
+   "A virus"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "Health",
+  "stage": "Mental Wellbeing",
+  "text": "When should someone seek professional help for low mood?",
+  "options": [
+   "Only in winter",
+   "Only if physically ill",
+   "Never",
+   "When it lasts and affects daily life"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Health",
+  "stage": "Mental Wellbeing",
+  "text": "Which chemicals are linked to the feel-good effect of exercise?",
+  "options": [
+   "Endorphins",
+   "Thyroxine",
+   "Cortisol",
+   "Insulin"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "Health",
+  "stage": "Mental Wellbeing",
+  "text": "Journaling can help by:",
+  "options": [
+   "Curing infections",
+   "Growing muscle",
+   "Raising blood sugar",
+   "Organizing thoughts and feelings"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Health",
+  "stage": "Mental Wellbeing",
+  "text": "Burnout is typically linked to:",
+  "options": [
+   "A virus",
+   "A vitamin deficiency",
+   "Prolonged stress at work or study",
+   "Lack of sunlight only"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Health",
+  "stage": "First Aid",
+  "text": "For a minor burn, you should first:",
+  "options": [
+   "Put ice directly on it",
+   "Pop the blisters",
+   "Cool it under running water",
+   "Apply butter"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Health",
+  "stage": "First Aid",
+  "text": "What does CPR stand for?",
+  "options": [
+   "Cardiac pressure relief",
+   "Cardiopulmonary resuscitation",
+   "Cardio pulse recovery",
+   "Central pulse rescue"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Health",
+  "stage": "First Aid",
+  "text": "For heavy bleeding, you should:",
+  "options": [
+   "Wash it repeatedly",
+   "Wait and watch",
+   "Lift nothing",
+   "Apply firm pressure"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Health",
+  "stage": "First Aid",
+  "text": "In Kenya, which number can you call in an emergency?",
+  "options": [
+   "0000",
+   "555",
+   "101",
+   "999 or 112"
+  ],
+  "correct": 3,
+  "time": 15
+ },
+ {
+  "category": "Health",
+  "stage": "First Aid",
+  "text": "For a choking adult, a common technique is:",
+  "options": [
+   "Lying them flat",
+   "Back blows and abdominal thrusts",
+   "Hitting the stomach",
+   "Giving water"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Health",
+  "stage": "First Aid",
+  "text": "For a suspected fracture, you should:",
+  "options": [
+   "Massage it",
+   "Walk on it",
+   "Immobilize the limb",
+   "Apply heat"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Health",
+  "stage": "First Aid",
+  "text": "The recovery position is for someone who:",
+  "options": [
+   "Is unconscious but breathing",
+   "Is choking",
+   "Has a nosebleed",
+   "Has a sprain"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "Health",
+  "stage": "First Aid",
+  "text": "For a nosebleed, you should:",
+  "options": [
+   "Lie flat",
+   "Lean forward and pinch the nose",
+   "Blow hard",
+   "Tilt the head back"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Health",
+  "stage": "First Aid",
+  "text": "Which item is essential in a first-aid kit?",
+  "options": [
+   "Matches",
+   "Cooking oil",
+   "Sterile bandages",
+   "Perfume"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Health",
+  "stage": "First Aid",
+  "text": "Adult CPR guidelines use how many compressions per breaths?",
+  "options": [
+   "50 to 5",
+   "30 compressions to 2 breaths",
+   "5 to 1",
+   "15 to 1"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Health",
+  "stage": "Advanced Health",
+  "text": "What does BMI stand for?",
+  "options": [
+   "Body Mass Index",
+   "Blood Mass Indicator",
+   "Basic Metabolic Intake",
+   "Body Muscle Index"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "Health",
+  "stage": "Advanced Health",
+  "text": "Which hormone lowers blood glucose?",
+  "options": [
+   "Cortisol",
+   "Insulin",
+   "Adrenaline",
+   "Glucagon"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Health",
+  "stage": "Advanced Health",
+  "text": "LDL cholesterol is often called:",
+  "options": [
+   "Bad cholesterol",
+   "Fiber",
+   "Good cholesterol",
+   "Blood sugar"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "Health",
+  "stage": "Advanced Health",
+  "text": "Antibiotics are effective against:",
+  "options": [
+   "Fungi only",
+   "Both bacteria and viruses",
+   "Bacteria",
+   "Viruses"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Health",
+  "stage": "Advanced Health",
+  "text": "Herd immunity means:",
+  "options": [
+   "Protection when most of a population is immune",
+   "Immunity from animals",
+   "Immunity from food",
+   "Lifelong immunity"
+  ],
+  "correct": 0,
+  "time": 15
+ },
+ {
+  "category": "Health",
+  "stage": "Advanced Health",
+  "text": "Which part of the blood helps clot wounds?",
+  "options": [
+   "White cells",
+   "Red cells",
+   "Platelets",
+   "Plasma"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Health",
+  "stage": "Advanced Health",
+  "text": "A normal adult resting heart rate is about:",
+  "options": [
+   "120 to 150",
+   "30 to 50",
+   "60 to 100 beats per minute",
+   "200"
+  ],
+  "correct": 2,
+  "time": 15
+ },
+ {
+  "category": "Health",
+  "stage": "Advanced Health",
+  "text": "Which organ detoxifies many substances in the body?",
+  "options": [
+   "Spleen",
+   "Liver",
+   "Heart",
+   "Pancreas"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Health",
+  "stage": "Advanced Health",
+  "text": "The glycemic index measures:",
+  "options": [
+   "Salt level",
+   "How fast foods raise blood sugar",
+   "Protein quality",
+   "Fat content"
+  ],
+  "correct": 1,
+  "time": 15
+ },
+ {
+  "category": "Health",
+  "stage": "Advanced Health",
+  "text": "Antibiotic resistance occurs when bacteria:",
+  "options": [
+   "Evolve to survive antibiotics",
+   "Become allergies",
+   "Stop growing",
+   "Become viruses"
+  ],
+  "correct": 0,
+  "time": 15
+ }
 ]
